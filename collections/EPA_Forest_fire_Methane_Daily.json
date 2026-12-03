@@ -20,7 +20,8 @@
       ],
       "Nodata": 0,
       "Bidx": 1,
-      "Unit": "10^12 [molec/cm2/s]"
+      "Unit": "10^12 [molec/cm2/s]",
+      "DisplayUnitMultiplier": 1e-12
     }
   ],
   "Image": "EPA_Forest_fire_Methane_Daily/thumbnail.jpg",

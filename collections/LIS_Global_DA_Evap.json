@@ -41,7 +41,8 @@
         0.0001
       ],
       "Bidx": 1,
-      "Unit": "mg/m2/s"
+      "Unit": "mg/m2/s",
+      "DisplayUnitMultiplier": 1e3
     }
   ],
   "Image": "LIS_Global_DA_Evap/thumbnail.jpg",
