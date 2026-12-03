@@ -76,23 +76,26 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0,
               "format": "range",
-              "minimum": 0,
-              "step": 1
+              "minimum": 0.0,
+              "default": 0.0,
+              "step": 50000000.0
             },
             "vmax": {
               "type": "number",
-              "default": 4500000000.0,
               "format": "range",
-              "maximum": 6750000000.0,
-              "step": 1
+              "maximum": 5650000000.0,
+              "default": 4500000000.0,
+              "step": 50000000.0
             }
           },
-          "format": "minmax"
+          "options": {
+            "displayUnitMultiplier": 1e-9
+          }
         },
         "rescale": {
           "type": "string",
@@ -286,11 +289,11 @@
     "legend": {
       "title": "10^9 [molec/cm2/s]",
       "scaleType": "continuous",
-      "tickFormat": ".0f",
       "domainProperties": [
         "vmin",
         "vmax"
       ],
+      "displayUnitMultiplier": 1e-9,
       "rangeProperty": "colormap_name"
     }
   },

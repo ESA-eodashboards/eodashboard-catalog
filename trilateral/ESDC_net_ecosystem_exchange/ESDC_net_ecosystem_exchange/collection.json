@@ -33,23 +33,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": -7,
               "format": "range",
-              "minimum": 0,
+              "minimum": -9.3,
+              "default": -7.0,
               "step": 0.1
             },
             "vmax": {
               "type": "number",
-              "default": 2,
               "format": "range",
-              "maximum": 3.0,
+              "maximum": 4.3,
+              "default": 2.0,
               "step": 0.1
             }
-          },
-          "format": "minmax"
+          }
         },
         "cbar": {
           "type": "string",
@@ -225,7 +225,6 @@
     "legend": {
       "title": "[gCm^-2d^-1]",
       "scaleType": "continuous",
-      "tickFormat": ".1f",
       "domainProperties": [
         "vmin",
         "vmax"

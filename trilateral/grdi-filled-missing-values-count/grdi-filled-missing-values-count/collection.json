@@ -53,23 +53,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0.0,
               "format": "range",
-              "minimum": 0,
-              "step": 1
+              "minimum": 0.0,
+              "default": 0.0,
+              "step": 1.0
             },
             "vmax": {
               "type": "number",
-              "default": 100.0,
               "format": "range",
-              "maximum": 150.0,
-              "step": 1
+              "maximum": 125.0,
+              "default": 100.0,
+              "step": 1.0
             }
-          },
-          "format": "minmax"
+          }
         },
         "rescale": {
           "type": "string",
@@ -263,7 +263,6 @@
     "legend": {
       "title": "index",
       "scaleType": "continuous",
-      "tickFormat": ".0f",
       "domainProperties": [
         "vmin",
         "vmax"

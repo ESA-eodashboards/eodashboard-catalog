@@ -228,18 +228,18 @@
       "C-SAR"
     ],
     "cities": [
-      "Beijing",
-      "Singapore",
-      "Arcadia",
       "Nagoya",
+      "Los Angeles",
       "Palm Springs",
-      "Los Angeles"
+      "Arcadia",
+      "Singapore",
+      "Beijing"
     ],
     "countries": [
-      "CN",
-      "JP",
       "US",
-      "SG"
+      "SG",
+      "CN",
+      "JP"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E9_car_containers/E9_car_containers.jpg"

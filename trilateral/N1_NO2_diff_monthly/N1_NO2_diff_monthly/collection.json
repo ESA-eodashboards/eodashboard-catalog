@@ -54,23 +54,26 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": -3000000000000000.0,
               "format": "range",
-              "minimum": 0,
-              "step": 1
+              "minimum": -4500000000000000.0,
+              "default": -3000000000000000.0,
+              "step": 50000000000000.0
             },
             "vmax": {
               "type": "number",
-              "default": 3000000000000000.0,
               "format": "range",
               "maximum": 4500000000000000.0,
-              "step": 1
+              "default": 3000000000000000.0,
+              "step": 50000000000000.0
             }
           },
-          "format": "minmax"
+          "options": {
+            "displayUnitMultiplier": 1e-15
+          }
         },
         "rescale": {
           "type": "string",
@@ -264,11 +267,11 @@
     "legend": {
       "title": "NO2 difference [10^15 molecules/cm²]",
       "scaleType": "continuous",
-      "tickFormat": ".0f",
       "domainProperties": [
         "vmin",
         "vmax"
       ],
+      "displayUnitMultiplier": 1e-15,
       "rangeProperty": "colormap_name"
     }
   },

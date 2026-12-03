@@ -222,13 +222,13 @@
     ],
     "sensor": [
       "MODIS",
-      "OLCI",
-      "SGLI"
+      "SGLI",
+      "OLCI"
     ],
     "cities": [
       "Kobe, TSM",
-      "Venice, TSM",
       "Tokyo, TSM",
+      "Venice, TSM",
       "Nagoya, TSM"
     ],
     "countries": [

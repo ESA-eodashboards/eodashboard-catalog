@@ -224,20 +224,20 @@
     ],
     "sensor": [
       "MODIS",
-      "OLCI",
-      "SGLI"
+      "SGLI",
+      "OLCI"
     ],
     "cities": [
       "Venice, chl-a",
-      "Tokyo, chl-a",
       "New York",
-      "Nagoya, chl-a",
-      "Kobe, chl-a"
+      "Tokyo, chl-a",
+      "Kobe, chl-a",
+      "Nagoya, chl-a"
     ],
     "countries": [
+      "US",
       "IT",
-      "JP",
-      "US"
+      "JP"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3b_water_quality_chl_chart/N3b_water_quality_chl_chart.jpg"

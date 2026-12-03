@@ -226,24 +226,24 @@
       "GOSAT"
     ],
     "sensor": [
-      "TANSO-FTS",
-      "TANSO-CAI"
+      "TANSO-CAI",
+      "TANSO-FTS"
     ],
     "cities": [
-      "Beijing",
-      "Mumbai",
+      "Shanghai",
       "Tokyo",
       "New York",
-      "Shanghai",
+      "New Delhi",
       "Dhaka",
-      "New Delhi"
+      "Beijing",
+      "Mumbai"
     ],
     "countries": [
-      "JP",
-      "IN",
       "BD",
-      "CN",
-      "US"
+      "IN",
+      "JP",
+      "US",
+      "CN"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N2_greenhouse_gases/N2_greenhouse_gases.jpg"

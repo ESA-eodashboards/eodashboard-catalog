@@ -34,23 +34,23 @@
         "vminmax": {
           "type": "object",
           "title": "Value Range",
+          "format": "minmax",
           "properties": {
             "vmin": {
               "type": "number",
-              "default": 0,
               "format": "range",
-              "minimum": 0,
-              "step": 1
+              "minimum": 0.0,
+              "default": 0.0,
+              "step": 1.0
             },
             "vmax": {
               "type": "number",
-              "default": 150,
               "format": "range",
-              "maximum": 225.0,
-              "step": 1
+              "maximum": 188.0,
+              "default": 150.0,
+              "step": 1.0
             }
-          },
-          "format": "minmax"
+          }
         },
         "cbar": {
           "type": "string",
@@ -226,7 +226,6 @@
     "legend": {
       "title": "[Mg C/ha]",
       "scaleType": "continuous",
-      "tickFormat": ".0f",
       "domainProperties": [
         "vmin",
         "vmax"

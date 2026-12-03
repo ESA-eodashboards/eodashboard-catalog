@@ -258,47 +258,47 @@
       "E13b"
     ],
     "themes": [
-      "covid-19",
-      "economy"
+      "economy",
+      "covid-19"
     ],
     "satellite": [
-      "Sentinel-2",
       "ALOS-2",
       "PlanetScope",
+      "Sentinel-2",
       "Sentinel-1"
     ],
     "sensor": [
+      "PSB.SD",
       "PALSAR-2",
       "MSI",
-      "PSB.SD",
       "C-SAR"
     ],
     "cities": [
-      "Beijing",
-      "Narita",
+      "Ontario",
+      "Rome",
+      "Beijing Daxing",
       "Heathrow",
-      "Oakland",
+      "Los Angeles",
       "New York",
+      "Oakland",
+      "Narita",
+      "San Francisco",
+      "Napa",
       "Hayward",
-      "San Jose",
       "Marin",
       "Newark",
-      "Paris",
-      "Ontario",
       "Buchannan",
-      "Beijing Daxing",
-      "Napa",
-      "San Francisco",
-      "Los Angeles",
-      "Rome"
+      "San Jose",
+      "Beijing",
+      "Paris"
     ],
     "countries": [
+      "IT",
       "JP",
-      "GB",
       "FR",
-      "CN",
       "US",
-      "IT"
+      "GB",
+      "CN"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E13b_parked_airplanes/E13b_parked_airplanes.jpg"
