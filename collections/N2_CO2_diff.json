@@ -58,7 +58,8 @@
         1e-06
       ],
       "Bidx": 1,
-      "Unit": "CO2 difference [ppm]"
+      "Unit": "CO2 difference [ppm]",
+      "DisplayUnitMultiplier": 1e6
     }
   ],
   "Provider": [

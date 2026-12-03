@@ -51,7 +51,8 @@
         "37e14"
       ],
       "Bidx": 1,
-      "Unit": "NO2 [10^14 molecules/cm\u00b2]"
+      "Unit": "NO2 [10^14 molecules/cm\u00b2]",
+      "DisplayUnitMultiplier": 1e-14
     }
   ],
   "Provider": [

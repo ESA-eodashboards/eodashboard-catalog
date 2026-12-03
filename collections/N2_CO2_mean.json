@@ -58,7 +58,8 @@
         0.000419
       ],
       "Bidx": 1,
-      "Unit": "CO2 mean concentration [ppm]"
+      "Unit": "CO2 mean concentration [ppm]",
+      "DisplayUnitMultiplier": 1e6
     }
   ],
   "Provider": [
