@@ -218,9 +218,9 @@
       "water"
     ],
     "satellite": [
+      "Sentinel-3",
       "Acqua",
-      "GCOM-C",
-      "Sentinel-3"
+      "GCOM-C"
     ],
     "sensor": [
       "OLCI",
@@ -228,11 +228,11 @@
       "SGLI"
     ],
     "cities": [
-      "Tokyo, chl-a",
-      "Venice, chl-a",
-      "Kobe, chl-a",
       "Nagoya, chl-a",
-      "New York"
+      "Venice, chl-a",
+      "New York",
+      "Tokyo, chl-a",
+      "Kobe, chl-a"
     ],
     "countries": [
       "IT",

@@ -192,26 +192,26 @@
       "agriculture"
     ],
     "satellite": [
-      "Landsat-8",
       "Sentinel-2",
+      "Landsat-8",
       "Sentinel-1"
     ],
     "sensor": [
-      "MSI",
       "OLI",
+      "MSI",
       "C-SAR"
     ],
     "cities": [
-      "Andalucia",
       "Extremadura",
-      "Castilla-La Mancha",
-      "Aragon",
-      "La Rioja",
-      "Comunidad Foral de Navarra",
-      "Comunidad de Madrid",
       "Castilla y Leon",
+      "Comunidad de Madrid",
+      "Aragon",
       "Region de Murcia",
+      "Comunidad Foral de Navarra",
       "Cataluna",
+      "Andalucia",
+      "La Rioja",
+      "Castilla-La Mancha",
       "Comunidad Valenciana"
     ],
     "countries": [

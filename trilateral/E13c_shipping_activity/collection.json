@@ -242,29 +242,29 @@
       "PlanetScope"
     ],
     "sensor": [
-      "MSI",
-      "PS2"
+      "PS2",
+      "MSI"
     ],
     "cities": [
       "Ghent",
-      "Genoa",
+      "Los Angeles",
+      "New York",
+      "Suez",
+      "Suez ",
       "Hamburg",
-      "Gdynia",
+      "Genoa",
       "San Francisco",
       "Dunkirk",
-      "Los Angeles",
-      "Suez ",
-      "Suez",
-      "New York"
+      "Gdynia"
     ],
     "countries": [
-      "PL",
-      "DE",
-      "BE",
-      "EG",
       "IT",
-      "US",
-      "FR"
+      "PL",
+      "FR",
+      "EG",
+      "BE",
+      "DE",
+      "US"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E13c_shipping_activity/E13c_shipping_activity.jpg"
