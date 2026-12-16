@@ -48,9 +48,10 @@
         },
         {
           "Identifier": "Sentinel-1",
-          "Url": "https://services.sentinel-hub.com/ogc/wms/",
+          "EndPoint": "https://sh.dataspace.copernicus.eu",
           "Type": "WMS",
-          "Layers": "E8_SENTINEL1"
+          "Layers": "E8_SENTINEL1",
+          "CustomSHEnvId": "CDSE"
         }
       ]
     }

@@ -265,10 +265,10 @@
   ],
   "Resources": [
     {
-      "EndPoint": "https://services.sentinel-hub.com/ogc/wms/{SH_INSTANCE_ID}",
+      "EndPoint": "https://sh.dataspace.copernicus.eu",
       "Name": "Sentinel Hub WMS",
-      "CollectionId": "sentinel-2-l2a",
-      "LayerId": "SENTINEL-2-L2A-TRUE-COLOR"
+      "LayerId": "SENTINEL_2_L2A_TRUE_COLOR",
+      "CustomSHEnvId": "CDSE"
     }
   ],
   "Provider": [
