@@ -48,7 +48,7 @@
         },
         {
           "Identifier": "Sentinel-1",
-          "EndPoint": "https://sh.dataspace.copernicus.eu",
+          "Url": "https://sh.dataspace.copernicus.eu",
           "Type": "WMS",
           "Layers": "SENTINEL_1_IW_VV",
           "CustomSHEnvId": "CDSE"
