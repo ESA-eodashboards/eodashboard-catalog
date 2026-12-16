@@ -220,8 +220,8 @@
       "economy"
     ],
     "satellite": [
-      "ALOS-2",
-      "Sentinel-1"
+      "Sentinel-1",
+      "ALOS-2"
     ],
     "sensor": [
       "PALSAR-2",
@@ -229,17 +229,17 @@
     ],
     "cities": [
       "Nagoya",
-      "Los Angeles",
       "Palm Springs",
+      "Beijing",
       "Arcadia",
-      "Singapore",
-      "Beijing"
+      "Los Angeles",
+      "Singapore"
     ],
     "countries": [
-      "US",
-      "SG",
       "CN",
-      "JP"
+      "JP",
+      "US",
+      "SG"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E9_car_containers/E9_car_containers.jpg"

@@ -12,7 +12,7 @@
     },
     {
       "rel": "wms",
-      "href": "https://services.sentinel-hub.com/ogc/wms/0635c213-17a1-48ee-aef7-9d1731695a54",
+      "href": "https://sh.dataspace.copernicus.eu",
       "type": "image/jpeg",
       "title": "West Antarctica (Sentinel-1)",
       "wms:layers": [
@@ -166,7 +166,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 23669,
+      "file:size": 23446,
       "roles": [
         "collection-mirror"
       ]

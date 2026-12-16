@@ -5,12 +5,6 @@
   "description": "## Early Rice Planting in Sacramento, California, USA\r\n\r\n\r\nThis indicator aims at assessing the state of rice cultivation near Sacramento (California, USA) by means of satellite imagery obtained from:\r\n###\r\n- [JAXA](https://global.jaxa.jp/) ALOS-2 PALSAR-2 and GCOM-C \r\n- [ESA](https://esa.int/) Sentinel-2 \r\n- [NASA](https://www.nasa.gov/)/[USGS](https://www.usgs.gov/) Landsat-8 \r\n\r\n\r\n### Overview\r\n\r\nThe satellite-based observations show that the rice planting, heading and harvesting in 2020 began earlier than the past two years in many regions, and rice planting area was larger than in 2019. \r\nAs for the timing of planting, effect of weather conditions is one reason.\r\nIn addition, there is a possibility that high rice price caused by the COVID-19 related concerns over global rice supply through potential increases in demand,\r\nthreats of export restrictions, and shortage of labor. \r\n\r\nRead more about this data in the corresponding story under theme AGRICULTURE.\r\n",
   "links": [
     {
-      "rel": "root",
-      "href": "../../../catalog.json",
-      "type": "application/json",
-      "title": "Earth Observing Dashboard"
-    },
-    {
       "rel": "service",
       "href": "https://xcube-geodb.brockmann-consult.de/eodash/6bf15325-f6a0-4b6a-bf80-a2491753f8f2/eodash_E10c_tri?aoi_id=eq.US08&select=site_name,city,color_code,time,aoi,measurement_value,indicator_value,reference_time,eo_sensor,reference_value,input_data",
       "type": "application/json",
@@ -64,6 +58,12 @@
       ],
       "id": "overlay_bright",
       "attribution": "{ Overlay: Data &copy; <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\">OpenStreetMap</a> contributors, Made with Natural Earth, Rendering &copy; <a href=\"https://eox.at\" target=\"_blank\">EOX</a> }"
+    },
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Earth Observing Dashboard"
     },
     {
       "rel": "parent",
@@ -196,7 +196,6 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 34761,
       "roles": [
         "collection-mirror"
       ]

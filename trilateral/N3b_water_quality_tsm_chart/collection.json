@@ -216,19 +216,19 @@
       "water"
     ],
     "satellite": [
-      "Sentinel-3",
+      "Acqua",
       "GCOM-C",
-      "Acqua"
+      "Sentinel-3"
     ],
     "sensor": [
+      "OLCI",
       "MODIS",
-      "SGLI",
-      "OLCI"
+      "SGLI"
     ],
     "cities": [
       "Kobe, TSM",
-      "Tokyo, TSM",
       "Venice, TSM",
+      "Tokyo, TSM",
       "Nagoya, TSM"
     ],
     "countries": [

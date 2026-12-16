@@ -275,14 +275,14 @@
     "satellite": [
       "Envisat",
       "OrbView-2",
-      "Suomi",
-      "Aqua"
+      "Aqua",
+      "Suomi"
     ],
     "sensor": [
-      "MODIS",
       "SeaWiFS",
+      "MERIS",
       "VIIRS",
-      "MERIS"
+      "MODIS"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/NPP_ocean_primary_productivity/NPP_ocean_primary_productivity.jpg"
