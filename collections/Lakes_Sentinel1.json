@@ -68,7 +68,7 @@
     {
       "EndPoint": "https://sh.dataspace.copernicus.eu",
       "Name": "Sentinel Hub WMS",
-      "LayerId": "SENTINEL_1_IW_VV",
+      "LayerId": "IW_VV",
       "CustomSHEnvId": "CDSE"
     }
   ],

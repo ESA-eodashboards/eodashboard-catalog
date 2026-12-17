@@ -64,7 +64,7 @@
       "CustomSHEnvId": "CDSE",
       "Name": "WMS",
       "Type": "OverwriteTimes",
-      "LayerId": "SENTINEL-1-EW",
+      "LayerId": "IW_VV",
       "OverwriteBBox": [
         -103,
         -75,
