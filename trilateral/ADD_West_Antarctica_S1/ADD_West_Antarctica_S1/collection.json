@@ -16,7 +16,7 @@
       "type": "image/jpeg",
       "title": "West Antarctica (Sentinel-1)",
       "wms:layers": [
-        "SENTINEL-1-EW"
+        "IW_VV"
       ],
       "role": [
         "data"
@@ -166,7 +166,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 23446,
+      "file:size": 23404,
       "roles": [
         "collection-mirror"
       ]

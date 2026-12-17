@@ -218,14 +218,14 @@
       "water"
     ],
     "satellite": [
-      "GCOM-C",
+      "Acqua",
       "Sentinel-3",
-      "Acqua"
+      "GCOM-C"
     ],
     "sensor": [
-      "OLCI",
+      "MODIS",
       "SGLI",
-      "MODIS"
+      "OLCI"
     ],
     "cities": [
       "Tokyo, chl-a",
@@ -235,8 +235,8 @@
       "New York"
     ],
     "countries": [
-      "JP",
       "IT",
+      "JP",
       "US"
     ],
     "thumbnail": [

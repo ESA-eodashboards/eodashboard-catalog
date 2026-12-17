@@ -264,41 +264,41 @@
     "satellite": [
       "Sentinel-1",
       "Sentinel-2",
-      "PlanetScope",
-      "ALOS-2"
+      "ALOS-2",
+      "PlanetScope"
     ],
     "sensor": [
       "MSI",
-      "PSB.SD",
       "PALSAR-2",
+      "PSB.SD",
       "C-SAR"
     ],
     "cities": [
+      "Buchannan",
+      "San Jose",
+      "Beijing Daxing",
+      "Hayward",
+      "Beijing",
+      "New York",
       "Heathrow",
+      "Rome",
+      "Los Angeles",
       "Ontario",
       "San Francisco",
-      "Beijing",
-      "Los Angeles",
-      "San Jose",
-      "Oakland",
-      "Newark",
-      "Hayward",
-      "Beijing Daxing",
-      "Narita",
-      "Buchannan",
       "Napa",
-      "New York",
-      "Rome",
+      "Narita",
+      "Newark",
+      "Oakland",
       "Marin",
       "Paris"
     ],
     "countries": [
+      "GB",
+      "FR",
       "JP",
       "IT",
-      "CN",
-      "FR",
       "US",
-      "GB"
+      "CN"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E13b_parked_airplanes/E13b_parked_airplanes.jpg"

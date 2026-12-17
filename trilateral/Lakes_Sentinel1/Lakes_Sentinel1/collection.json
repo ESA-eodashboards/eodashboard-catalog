@@ -28,7 +28,7 @@
       "type": "image/png",
       "title": "Lakes collection (Sentinel 1)",
       "wms:layers": [
-        "SENTINEL_1_IW_VV"
+        "IW_VV"
       ],
       "role": [
         "data"
