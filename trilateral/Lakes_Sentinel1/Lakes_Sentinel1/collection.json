@@ -5,16 +5,10 @@
   "description": "## Sentinel 1 for Lake areas\n\n",
   "links": [
     {
-      "rel": "wms",
-      "href": "https://services.sentinel-hub.com/ogc/wms/0635c213-17a1-48ee-aef7-9d1731695a54",
-      "type": "image/png",
-      "title": "Lakes collection (Sentinel 1)",
-      "wms:layers": [
-        "SENTINEL_1_IW_VV"
-      ],
-      "role": [
-        "data"
-      ]
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Earth Observing Dashboard"
     },
     {
       "rel": "child",
@@ -29,10 +23,16 @@
       "city": "Tonlé Sap (S1-VV)"
     },
     {
-      "rel": "root",
-      "href": "../../catalog.json",
-      "type": "application/json",
-      "title": "Earth Observing Dashboard"
+      "rel": "wms",
+      "href": "https://sh.dataspace.copernicus.eu/ogc/wms/d83739eb-f934-4635-a204-510fe6733454",
+      "type": "image/png",
+      "title": "Lakes collection (Sentinel 1)",
+      "wms:layers": [
+        "SENTINEL_1_IW_VV"
+      ],
+      "role": [
+        "data"
+      ]
     },
     {
       "rel": "parent",

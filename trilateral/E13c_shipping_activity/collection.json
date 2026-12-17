@@ -246,25 +246,25 @@
       "MSI"
     ],
     "cities": [
-      "Ghent",
+      "San Francisco",
       "Los Angeles",
-      "New York",
-      "Suez",
       "Suez ",
       "Hamburg",
       "Genoa",
-      "San Francisco",
+      "Gdynia",
       "Dunkirk",
-      "Gdynia"
+      "Ghent",
+      "Suez",
+      "New York"
     ],
     "countries": [
       "IT",
-      "PL",
-      "FR",
-      "EG",
-      "BE",
       "DE",
-      "US"
+      "FR",
+      "BE",
+      "US",
+      "PL",
+      "EG"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E13c_shipping_activity/E13c_shipping_activity.jpg"

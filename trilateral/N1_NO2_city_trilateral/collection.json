@@ -205,26 +205,26 @@
       "TROPOMI"
     ],
     "cities": [
-      "Paris",
+      "San Francisco",
       "Beijing",
-      "Rome",
+      "Los Angeles",
+      "Madrid",
+      "Tokyo",
       "New York",
       "New Delhi",
-      "Mumbai",
-      "Madrid",
-      "San Francisco",
+      "Rome",
       "Milan",
-      "Los Angeles",
-      "Tokyo"
+      "Mumbai",
+      "Paris"
     ],
     "countries": [
       "ES",
       "IT",
-      "FR",
-      "JP",
-      "IN",
       "CN",
-      "US"
+      "JP",
+      "FR",
+      "US",
+      "IN"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_NO2_trilateral/N1_NO2_city_trilateral.jpg"

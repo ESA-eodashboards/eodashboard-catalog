@@ -216,24 +216,24 @@
       "water"
     ],
     "satellite": [
+      "GCOM-C",
       "Sentinel-3",
-      "Acqua",
-      "GCOM-C"
+      "Acqua"
     ],
     "sensor": [
       "OLCI",
-      "MODIS",
-      "SGLI"
+      "SGLI",
+      "MODIS"
     ],
     "cities": [
-      "Venice, TSM",
       "Kobe, TSM",
-      "Tokyo, TSM",
-      "Nagoya, TSM"
+      "Nagoya, TSM",
+      "Venice, TSM",
+      "Tokyo, TSM"
     ],
     "countries": [
-      "IT",
-      "JP"
+      "JP",
+      "IT"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3b_water_quality_tsm_chart/N3b_water_quality_tsm_chart.jpg"

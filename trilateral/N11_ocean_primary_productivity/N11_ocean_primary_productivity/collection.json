@@ -29,6 +29,9 @@
       "title": "Ocean Primary Productivity (GCOM-C)"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
   "sci:publications": [
     {
       "citation": "Kameda, T., Ishizaka, J. Size-Fractionated Primary Production Estimated by a Two-Phytoplankton Community Model Applicable to Ocean Color Remote Sensing. J Oceanogr 61, 663–672 (2005).\n",
@@ -117,6 +120,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
+      "file:size": 16446,
       "roles": [
         "collection-mirror"
       ]

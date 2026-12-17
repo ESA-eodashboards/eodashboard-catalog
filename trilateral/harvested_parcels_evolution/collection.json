@@ -197,22 +197,22 @@
       "Sentinel-1"
     ],
     "sensor": [
-      "OLI",
       "MSI",
-      "C-SAR"
+      "C-SAR",
+      "OLI"
     ],
     "cities": [
       "Extremadura",
-      "Castilla y Leon",
       "Comunidad de Madrid",
-      "Aragon",
-      "Region de Murcia",
-      "Comunidad Foral de Navarra",
-      "Cataluna",
       "Andalucia",
       "La Rioja",
+      "Aragon",
+      "Cataluna",
+      "Comunidad Valenciana",
+      "Castilla y Leon",
+      "Region de Murcia",
       "Castilla-La Mancha",
-      "Comunidad Valenciana"
+      "Comunidad Foral de Navarra"
     ],
     "countries": [
       "ES"

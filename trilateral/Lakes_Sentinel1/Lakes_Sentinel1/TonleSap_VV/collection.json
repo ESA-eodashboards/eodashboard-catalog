@@ -5,8 +5,14 @@
   "description": "## Sentinel 1 for Lake areas\n\n",
   "links": [
     {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Earth Observing Dashboard"
+    },
+    {
       "rel": "wms",
-      "href": "https://services.sentinel-hub.com/ogc/wms/0635c213-17a1-48ee-aef7-9d1731695a54",
+      "href": "https://sh.dataspace.copernicus.eu/ogc/wms/d83739eb-f934-4635-a204-510fe6733454",
       "type": "image/png",
       "title": "Lakes collection (Sentinel 1)",
       "wms:layers": [
@@ -63,12 +69,6 @@
       ],
       "id": "overlay_bright",
       "attribution": "{ Overlay: Data &copy; <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\">OpenStreetMap</a> contributors, Made with Natural Earth, Rendering &copy; <a href=\"https://eox.at\" target=\"_blank\">EOX</a> }"
-    },
-    {
-      "rel": "root",
-      "href": "../../../catalog.json",
-      "type": "application/json",
-      "title": "Earth Observing Dashboard"
     },
     {
       "rel": "parent",
@@ -135,6 +135,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
+      "file:size": 14897,
       "roles": [
         "collection-mirror"
       ]

@@ -231,19 +231,19 @@
     ],
     "cities": [
       "Beijing",
-      "New York",
+      "Tokyo",
+      "Dhaka",
       "New Delhi",
       "Shanghai",
-      "Mumbai",
-      "Dhaka",
-      "Tokyo"
+      "New York",
+      "Mumbai"
     ],
     "countries": [
-      "BD",
       "JP",
-      "IN",
       "CN",
-      "US"
+      "US",
+      "BD",
+      "IN"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N2_greenhouse_gases/N2_greenhouse_gases.jpg"

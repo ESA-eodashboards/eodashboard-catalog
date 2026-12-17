@@ -29,6 +29,9 @@
       "title": "Nitrogen dioxide daily (Cairo) [mol/m3]"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
   "subtitle": "NO2 daily column density in Cairo based on Sentinel-5P data",
   "eox:colorlegend": {
     "domain": [
@@ -112,6 +115,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
+      "file:size": 14215,
       "roles": [
         "collection-mirror"
       ]

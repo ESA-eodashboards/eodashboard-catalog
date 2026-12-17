@@ -218,26 +218,26 @@
       "water"
     ],
     "satellite": [
+      "GCOM-C",
       "Sentinel-3",
-      "Acqua",
-      "GCOM-C"
+      "Acqua"
     ],
     "sensor": [
       "OLCI",
-      "MODIS",
-      "SGLI"
+      "SGLI",
+      "MODIS"
     ],
     "cities": [
-      "Nagoya, chl-a",
-      "Venice, chl-a",
-      "New York",
       "Tokyo, chl-a",
-      "Kobe, chl-a"
+      "Venice, chl-a",
+      "Kobe, chl-a",
+      "Nagoya, chl-a",
+      "New York"
     ],
     "countries": [
+      "JP",
       "IT",
-      "US",
-      "JP"
+      "US"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3b_water_quality_chl_chart/N3b_water_quality_chl_chart.jpg"
