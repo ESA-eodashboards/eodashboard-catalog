@@ -262,21 +262,21 @@
       "agriculture"
     ],
     "satellite": [
-      "Landsat-8",
-      "Sentinel-2",
+      "GCOM-C",
       "ALOS-2",
-      "GCOM-C"
+      "Landsat-8",
+      "Sentinel-2"
     ],
     "sensor": [
       "OLI",
+      "SGLI",
       "MSI",
-      "PALSAR-2",
-      "SGLI"
+      "PALSAR-2"
     ],
     "cities": [
-      "Yolo",
       "Colusa",
       "Glenn (GCOM-C)",
+      "Yolo",
       "Glenn"
     ],
     "countries": [

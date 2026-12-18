@@ -238,33 +238,33 @@
       "economy"
     ],
     "satellite": [
-      "Sentinel-2",
-      "PlanetScope"
+      "PlanetScope",
+      "Sentinel-2"
     ],
     "sensor": [
-      "MSI",
-      "PS2"
+      "PS2",
+      "MSI"
     ],
     "cities": [
-      "Gdynia",
-      "Dunkirk",
-      "New York",
-      "Suez",
-      "Los Angeles",
-      "San Francisco",
-      "Suez ",
       "Hamburg",
+      "San Francisco",
+      "Dunkirk",
+      "Suez ",
       "Genoa",
-      "Ghent"
+      "Los Angeles",
+      "New York",
+      "Ghent",
+      "Gdynia",
+      "Suez"
     ],
     "countries": [
+      "EG",
       "US",
-      "FR",
+      "BE",
       "DE",
       "IT",
       "PL",
-      "EG",
-      "BE"
+      "FR"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E13c_shipping_activity/E13c_shipping_activity.jpg"

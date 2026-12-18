@@ -14,11 +14,11 @@
       "rel": "child",
       "href": "./IT10/collection.json",
       "type": "application/json",
-      "title": "Venice, TSM - N3b_water_quality_tsm_chart",
+      "title": "Venice - N3b_water_quality_tsm_chart",
       "id": "IT10",
-      "latlng": " 45.314247,  12.508055",
+      "latlng": "45.31421, 12.50811",
       "country": "IT",
-      "name": "Venice, TSM"
+      "name": "Venice"
     },
     {
       "rel": "child",
@@ -100,16 +100,16 @@
     "spatial": {
       "bbox": [
         [
-          12.308055000000001,
+          12.308110000000001,
           34.349999999999994,
           140.1,
-          45.514247000000005
+          45.514210000000006
         ],
         [
-          12.308055000000001,
-          45.114247,
-          12.708055,
-          45.514247000000005
+          12.308110000000001,
+          45.11421,
+          12.70811,
+          45.514210000000006
         ],
         [
           134.95000000000002,
@@ -135,7 +135,7 @@
       "interval": [
         [
           "2019-01-04T11:50:00Z",
-          "2026-08-29T00:00:00Z"
+          "2026-11-28T00:00:00Z"
         ]
       ]
     }
@@ -157,7 +157,7 @@
   ],
   "summaries": {
     "cities": [
-      "Venice, TSM",
+      "Venice",
       "Kobe, TSM",
       "Nagoya, TSM",
       "Tokyo, TSM"

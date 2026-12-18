@@ -205,25 +205,25 @@
       "TROPOMI"
     ],
     "cities": [
-      "New Delhi",
-      "Beijing",
-      "Madrid",
-      "Mumbai",
-      "Rome",
-      "Tokyo",
-      "Los Angeles",
-      "Milan",
       "San Francisco",
+      "Paris",
+      "Madrid",
+      "Beijing",
+      "Mumbai",
+      "Milan",
+      "Tokyo",
+      "New Delhi",
+      "Los Angeles",
       "New York",
-      "Paris"
+      "Rome"
     ],
     "countries": [
+      "JP",
       "ES",
       "IN",
-      "FR",
-      "JP",
-      "IT",
       "US",
+      "IT",
+      "FR",
       "CN"
     ],
     "thumbnail": [
