@@ -104,7 +104,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Estimates from GEOGLAM Crop Monitor",
   "eodash:stories": {
@@ -166,6 +167,12 @@
   "insituSources": [
     "Other"
   ],
+  "stats:items": {
+    "count": 58
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Crop Conditions (GEOGLAM)",
   "extent": {
     "spatial": {

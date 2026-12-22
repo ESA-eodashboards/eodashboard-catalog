@@ -110,7 +110,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:publications": [
     {
@@ -193,6 +194,12 @@
     "Other"
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
+  "stats:items": {
+    "count": 12885
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Lakes surface water temperature",
   "extent": {
     "spatial": {

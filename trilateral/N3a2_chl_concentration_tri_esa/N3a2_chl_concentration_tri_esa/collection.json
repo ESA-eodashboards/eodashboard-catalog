@@ -96,6 +96,9 @@
       "title": "Chlorophyll-a concentration from Sentinel-3"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Chlorophyll-a concentration maps",
   "eox:colorlegend": {
     "domain": [
@@ -138,6 +141,12 @@
     "Sentinel-3"
   ],
   "endpointtype": "Sentinel Hub_byoc",
+  "stats:items": {
+    "count": 1878
+  },
+  "stats:collections": {
+    "count": 6
+  },
   "title": "Chlorophyll-a concentration from Sentinel-3",
   "extent": {
     "spatial": {

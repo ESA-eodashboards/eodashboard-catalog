@@ -116,6 +116,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Total suspended matter maps",
   "eox:colorlegend": {
     "domain": [
@@ -158,6 +161,12 @@
     "GCOM-C"
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
+  "stats:items": {
+    "count": 1381
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Total suspended matter from GCOM-C",
   "extent": {
     "spatial": {

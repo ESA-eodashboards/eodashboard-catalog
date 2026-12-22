@@ -67,6 +67,9 @@
       "title": "Chlorophyll-a concentration"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Chlorophyll-a concentration time series",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3b_water_quality_chl_chart/N3b_water_quality_chl_chart.jpg",
   "themes": [
@@ -105,6 +108,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 5
+  },
   "title": "Chlorophyll-a concentration",
   "extent": {
     "spatial": {

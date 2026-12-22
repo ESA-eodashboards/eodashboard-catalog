@@ -1268,7 +1268,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "People mobility data showing the impact of COVID-19 lockdown restrictions",
   "eodash:stories": {
@@ -1426,6 +1427,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 125
+  },
   "title": "People Mobility Reports",
   "extent": {
     "spatial": {

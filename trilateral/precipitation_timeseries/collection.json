@@ -112,7 +112,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Precipitation Timeseries",
   "eodash:stories": {
@@ -169,6 +170,12 @@
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/SMCTS_soil_moisture_timeseries/chart.json",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Local Precipitation from GCOM-W",
   "extent": {
     "spatial": {
@@ -215,8 +222,8 @@
       "Paraná"
     ],
     "countries": [
-      "US",
-      "BR"
+      "BR",
+      "US"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/PRCTS_precipitation_timeseries/PRCTS_precipitation_timeseries.jpg"

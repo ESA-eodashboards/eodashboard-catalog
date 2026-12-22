@@ -130,6 +130,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Total Column NO2 averaged over a 50x50 sqkm area",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_NO2_trilateral/N1_NO2_city_trilateral.jpg",
   "themes": [
@@ -153,6 +156,12 @@
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/geodb_vega_definition.json",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Nitrogen Dioxide at City level",
   "extent": {
     "spatial": {
@@ -205,26 +214,26 @@
       "TROPOMI"
     ],
     "cities": [
-      "San Francisco",
-      "Paris",
-      "Madrid",
-      "Beijing",
-      "Mumbai",
-      "Milan",
-      "Tokyo",
-      "New Delhi",
       "Los Angeles",
+      "Mumbai",
+      "Beijing",
+      "Tokyo",
+      "Madrid",
+      "Paris",
+      "San Francisco",
+      "New Delhi",
       "New York",
-      "Rome"
+      "Rome",
+      "Milan"
     ],
     "countries": [
-      "JP",
-      "ES",
-      "IN",
-      "US",
       "IT",
+      "JP",
       "FR",
-      "CN"
+      "CN",
+      "IN",
+      "ES",
+      "US"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_NO2_trilateral/N1_NO2_city_trilateral.jpg"

@@ -125,6 +125,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Total suspended matter maps",
   "eox:colorlegend": {
     "domain": [
@@ -167,6 +170,12 @@
     "Acqua"
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
+  "stats:items": {
+    "count": 272
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Total suspended matter maps from MODIS",
   "extent": {
     "spatial": {
@@ -209,13 +218,13 @@
       "MODIS"
     ],
     "cities": [
+      "New York",
       "San Francisco",
-      "North Adriatic",
-      "New York"
+      "North Adriatic"
     ],
     "countries": [
-      "US",
-      "IT"
+      "IT",
+      "US"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3a2_total_suspended_matter_tri/thumbnail.jpg"

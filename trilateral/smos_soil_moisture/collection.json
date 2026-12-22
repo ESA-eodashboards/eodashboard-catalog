@@ -120,6 +120,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/SMOS_SM/SMOS_SM.png",
   "themes": [
     "agriculture"
@@ -158,6 +161,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/xcube_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/SMOS_SM/chart.json",
+  "stats:items": {
+    "count": 52
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "SMOS Soil Moisture",
   "extent": {
     "spatial": {

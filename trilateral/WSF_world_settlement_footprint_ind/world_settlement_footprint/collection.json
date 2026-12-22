@@ -39,7 +39,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:doi": "10.1553/giscience2021_01_s33",
   "sci:citation": "Marconcini, M., Metz-Marconcini, A., Esch, T., Gorelick, N. (2021). Understanding Current Trends in Global Urbanisation – The World Settlement Footprint suite. GI_Forum, 1, 33-38.\n",
@@ -154,6 +155,9 @@
     "Sentinel-2"
   ],
   "endpointtype": "WMS_OverwriteTimes",
+  "stats:items": {
+    "count": 31
+  },
   "title": "World settlement footprint",
   "extent": {
     "spatial": {
@@ -187,7 +191,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 15291,
+      "file:size": 15238,
       "roles": [
         "collection-mirror"
       ]

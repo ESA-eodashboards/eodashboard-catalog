@@ -99,7 +99,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:publications": [
     {
@@ -167,6 +168,12 @@
   "satellite": [
     "Sentinel-5p"
   ],
+  "stats:items": {
+    "count": 3
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Solar induced chlorophyll fluorescence",
   "extent": {
     "spatial": {

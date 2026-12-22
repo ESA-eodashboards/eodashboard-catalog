@@ -128,6 +128,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Evolution of harvested parcels in percentage",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E10a6_harvested_parcels_evolution/E10a6_harvested_parcels_evolution.jpg",
   "themes": [
@@ -156,6 +159,12 @@
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/E10a6_harvested_parcels_evolution/chart.json",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Harvested parcels",
   "extent": {
     "spatial": {
@@ -197,22 +206,22 @@
       "Sentinel-2"
     ],
     "sensor": [
-      "C-SAR",
       "MSI",
-      "OLI"
+      "OLI",
+      "C-SAR"
     ],
     "cities": [
       "Region de Murcia",
-      "Cataluna",
-      "Extremadura",
       "Comunidad de Madrid",
       "Comunidad Foral de Navarra",
-      "Andalucia",
       "Comunidad Valenciana",
-      "Castilla-La Mancha",
-      "Aragon",
       "La Rioja",
-      "Castilla y Leon"
+      "Castilla-La Mancha",
+      "Extremadura",
+      "Castilla y Leon",
+      "Aragon",
+      "Cataluna",
+      "Andalucia"
     ],
     "countries": [
       "ES"

@@ -1648,7 +1648,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:citation": "Edouard Mathieu, Hannah Ritchie, Lucas Rodés-Guirao, Cameron Appel, Charlie Giattino, Joe Hasell, Bobbie Macdonald, Saloni Dattani, Diana Beltekian, Esteban Ortiz-Ospina and Max Roser (2020) - \"Coronavirus Pandemic (COVID-19)\". \nPublished online at OurWorldInData.org. Retrieved from: 'https://ourworldindata.org/coronavirus' [Online Resource]\n",
   "eodash:stories": {
@@ -1790,6 +1791,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 163
+  },
   "title": "Covid-19 Vaccinations",
   "extent": {
     "spatial": {

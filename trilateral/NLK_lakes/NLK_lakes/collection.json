@@ -235,7 +235,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:stories": {
     "lakes-climate": {
@@ -317,6 +318,12 @@
     "Landsat-8"
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
+  "stats:items": {
+    "count": 2101
+  },
+  "stats:collections": {
+    "count": 5
+  },
   "title": "Lakes collection (Landsat-8)",
   "extent": {
     "spatial": {
@@ -377,19 +384,19 @@
   ],
   "summaries": {
     "cities": [
-      "Balaton Lake",
       "Biwa Lake",
+      "Balaton Lake",
+      "Vänern Lake",
       "Aral Lake",
-      "Tonlé Sap Lake",
-      "Vänern Lake"
+      "Tonlé Sap Lake"
     ],
     "countries": [
-      "SW",
       "JP",
-      "UZ",
+      "SW",
       "KZ",
-      "KH",
-      "HU"
+      "HU",
+      "UZ",
+      "KH"
     ]
   },
   "assets": {

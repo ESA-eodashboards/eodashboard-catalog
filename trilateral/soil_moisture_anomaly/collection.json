@@ -96,7 +96,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Global Soil Moisture Anomaly",
   "eox:colorlegend": {
@@ -160,6 +161,12 @@
   "satellite": [
     "Other"
   ],
+  "stats:items": {
+    "count": 53
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Soil Moisture Anomaly from GSMaP",
   "extent": {
     "spatial": {

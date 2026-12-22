@@ -25,7 +25,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Estimates from GEOGLAM Crop Monitor",
   "eodash:stories": {
@@ -88,6 +89,9 @@
     "Other"
   ],
   "endpointtype": "VEDA_cog",
+  "stats:items": {
+    "count": 58
+  },
   "title": "Crop Conditions (GEOGLAM)",
   "extent": {
     "spatial": {
@@ -124,7 +128,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 32914,
+      "file:size": 33418,
       "roles": [
         "collection-mirror"
       ]

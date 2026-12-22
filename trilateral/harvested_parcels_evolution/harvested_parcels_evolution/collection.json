@@ -237,6 +237,9 @@
       "title": "Harvested parcels"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Evolution of harvested parcels in percentage",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E10a6_harvested_parcels_evolution/E10a6_harvested_parcels_evolution.jpg",
   "themes": [
@@ -265,6 +268,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 22
+  },
   "title": "Harvested parcels",
   "extent": {
     "spatial": {

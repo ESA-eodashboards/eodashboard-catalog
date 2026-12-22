@@ -113,7 +113,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:stories": {
     "lakes-climate": {
@@ -207,6 +208,12 @@
     "Sentinel-2"
   ],
   "endpointtype": "Sentinel Hub WMS",
+  "stats:items": {
+    "count": 695
+  },
+  "stats:collections": {
+    "count": 7
+  },
   "title": "Lakes collection (Sentinel 2)",
   "extent": {
     "spatial": {

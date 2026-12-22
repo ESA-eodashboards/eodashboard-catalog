@@ -42,7 +42,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:citation": "European Commission Directorate-General Joint Research Centre. Lake Water Quality 2016-present (raster 300 m), global, 10-daily - version 1. \nhttps://land.copernicus.vgt.vito.be/geonetwork/srv/api/records/clms_global_lwq_300m_v1_10daily-nrt\n",
   "subtitle": "CLMS Lake Water Quality NRT 300m",
@@ -86,6 +87,9 @@
     "Sentinel-3"
   ],
   "endpointtype": "Sentinel Hub_zarr",
+  "stats:items": {
+    "count": 108
+  },
   "title": "Lake water quality (turbidity)",
   "extent": {
     "spatial": {
@@ -119,7 +123,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 21096,
+      "file:size": 22372,
       "roles": [
         "collection-mirror"
       ]

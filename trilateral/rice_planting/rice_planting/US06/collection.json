@@ -74,7 +74,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/empty_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/E10c_rice_planting/chart.json",
@@ -151,6 +152,9 @@
     "Sentinel-2",
     "Landsat-8"
   ],
+  "stats:items": {
+    "count": 52
+  },
   "title": "Yolo - rice_planting",
   "extent": {
     "spatial": {
@@ -196,7 +200,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 14651,
+      "file:size": 14617,
       "roles": [
         "collection-mirror"
       ]

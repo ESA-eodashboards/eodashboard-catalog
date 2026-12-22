@@ -99,6 +99,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "NCEO Africa AGB map for 2017 at 100 m spatial resolution",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/nceo_africa_2017/nceo_africa_2017.jpg",
   "themes": [
@@ -119,6 +122,12 @@
   "satellite": [
     "Other"
   ],
+  "stats:items": {
+    "count": 1
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Aboveground Woody Biomass",
   "extent": {
     "spatial": {

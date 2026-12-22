@@ -173,6 +173,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Multi-temporal Change Detection",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/MCD_S14Amazonas_detections/thumbnail.jpg",
   "themes": [
@@ -192,6 +195,12 @@
   "satellite": [
     "Sentinel-1"
   ],
+  "stats:items": {
+    "count": 59
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "ESA Sentinel-1 for Science Amazonas",
   "extent": {
     "spatial": {

@@ -72,7 +72,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "30-meter Black Marble High Definition (HD) nighttime lights",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N5_nightlights/N5_nightlights.jpg",
@@ -318,6 +319,9 @@
       "rangeProperty": "colormap_name"
     }
   },
+  "stats:items": {
+    "count": 39
+  },
   "title": "Fukuoka",
   "extent": {
     "spatial": {
@@ -354,7 +358,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 34573,
+      "file:size": 34931,
       "roles": [
         "collection-mirror"
       ]

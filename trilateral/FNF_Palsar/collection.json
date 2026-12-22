@@ -104,7 +104,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eox:colorlegend": {
     "domain": [
@@ -167,6 +168,12 @@
     "ALOS",
     "ALOS-2"
   ],
+  "stats:items": {
+    "count": 4
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "PALSAR-2/PALSAR Forest/Non-Forest Map",
   "extent": {
     "spatial": {
@@ -207,8 +214,8 @@
       "ALOS"
     ],
     "sensor": [
-      "PALSAR-2",
-      "PALSAR"
+      "PALSAR",
+      "PALSAR-2"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/FNF_Palsar/FNF_Palsar.jpg"

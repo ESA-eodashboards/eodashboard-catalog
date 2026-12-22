@@ -118,6 +118,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Daily Methane Monitoring",
   "eox:colorlegend": {
     "domain": [
@@ -169,6 +172,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/sh_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_methane_monitoring/chart.json",
+  "stats:items": {
+    "count": 392
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Methane monitoring",
   "extent": {
     "spatial": {
@@ -217,8 +226,8 @@
       "GOSAT"
     ],
     "sensor": [
-      "TROPOMI",
-      "TANSO"
+      "TANSO",
+      "TROPOMI"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_methane_monitoring/N1_methane_monitoring.jpg"

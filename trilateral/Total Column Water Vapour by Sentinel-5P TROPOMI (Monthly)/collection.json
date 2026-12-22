@@ -105,6 +105,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "eox:colorlegend": {
     "domain": [
       0.0,
@@ -411,6 +414,12 @@
   "satellite": [
     "Sentinel-5P"
   ],
+  "stats:items": {
+    "count": 3
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Total Column Water Vapour by Sentinel-5P TROPOMI (Monthly)",
   "extent": {
     "spatial": {

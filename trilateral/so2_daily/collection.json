@@ -108,6 +108,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Global daily SO2",
   "eox:colorlegend": {
     "domain": [
@@ -151,6 +154,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/sh_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_SO2/chart.json",
+  "stats:items": {
+    "count": 2595
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Sulfur Dioxide observed by Sentinel-5p TROPOMI",
   "extent": {
     "spatial": {

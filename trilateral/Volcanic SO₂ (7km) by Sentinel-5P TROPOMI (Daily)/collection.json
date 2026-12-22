@@ -107,7 +107,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eox:colorlegend": {
     "domain": [
@@ -433,6 +434,12 @@
   "satellite": [
     "Sentinel-5P"
   ],
+  "stats:items": {
+    "count": 1
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Volcanic SO₂ (7km) by Sentinel-5P TROPOMI (Daily)",
   "extent": {
     "spatial": {

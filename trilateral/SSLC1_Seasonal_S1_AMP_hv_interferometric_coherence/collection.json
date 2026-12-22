@@ -108,6 +108,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "sci:doi": "10.5067/8W33RRS6S2RV",
   "sci:citation": "Kellndorfer, J. , O. Cartus, M. Lavalle,  C. Magnard, P. Milillo, S. Oveisgharan, B. Osmanoglu, P. Rosen, and U. Wegmüller. 2022. \nGlobal seasonal Sentinel-1 interferometric coherence and backscatter data set. \nFairbanks, Alaska USA. NASA Alaska Satellite Facility Synthetic Aperture Radar Distributed Active Archive Center.\n",
   "sci:publications": [
@@ -137,6 +140,12 @@
   "satellite": [
     "Sentinel-1"
   ],
+  "stats:items": {
+    "count": 4
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Global seasonal Sentinel-1 backscatter",
   "extent": {
     "spatial": {

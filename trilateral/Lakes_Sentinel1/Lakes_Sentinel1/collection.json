@@ -41,6 +41,9 @@
       "title": "Lakes collection (Sentinel 1)"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/Lakes_Sentinel1/thumbnail.jpg",
   "themes": [
     "water"
@@ -64,6 +67,12 @@
     "Sentinel-1"
   ],
   "endpointtype": "Sentinel Hub WMS",
+  "stats:items": {
+    "count": 16
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Lakes collection (Sentinel 1)",
   "extent": {
     "spatial": {

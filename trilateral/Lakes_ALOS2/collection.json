@@ -112,7 +112,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:stories": {
     "lakes-climate": {
@@ -177,6 +178,12 @@
   "satellite": [
     "ALOS-2"
   ],
+  "stats:items": {
+    "count": 12
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Lakes collection (ALOS2-HH/HV)",
   "extent": {
     "spatial": {

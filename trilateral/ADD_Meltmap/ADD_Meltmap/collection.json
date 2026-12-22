@@ -35,7 +35,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:citation": "Citing the data:\nLindsley, R. D. and Long, D. G. (2010): Standard BYU ASCAT land/ice image products. Microwave Earth Remote Sensing Laboratory, 3\n",
   "subtitle": "Antarctica Meltmap from 4D Antarctica",
@@ -135,6 +136,9 @@
     "def": "+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs"
   },
   "endpointtype": "WMS_OverwriteTimes",
+  "stats:items": {
+    "count": 783
+  },
   "title": "Antarctica Meltmap",
   "extent": {
     "spatial": {
@@ -172,7 +176,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 34007,
+      "file:size": 33959,
       "roles": [
         "collection-mirror"
       ]

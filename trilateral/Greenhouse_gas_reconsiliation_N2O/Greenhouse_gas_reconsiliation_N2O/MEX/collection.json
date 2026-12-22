@@ -72,6 +72,9 @@
       "title": "Nitrous oxide from CCI RECCAP2"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/empty_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/GGI_N2O/chart.json",
   "subcode": "GGI_N2O",
@@ -93,6 +96,9 @@
   "satellite": [
     "Other"
   ],
+  "stats:items": {
+    "count": 0
+  },
   "title": "Mexico - Greenhouse_gas_reconsiliation_N2O",
   "extent": {
     "spatial": {

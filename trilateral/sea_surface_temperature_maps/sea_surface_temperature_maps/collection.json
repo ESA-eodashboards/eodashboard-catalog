@@ -97,6 +97,9 @@
       "title": "Sea surface temperature maps"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Sea surface temperature description",
   "eox:colorlegend": {
     "domain": [
@@ -138,6 +141,12 @@
     "Sentinel-3"
   ],
   "endpointtype": "Sentinel Hub_byoc",
+  "stats:items": {
+    "count": 1878
+  },
+  "stats:collections": {
+    "count": 6
+  },
   "title": "Sea surface temperature maps",
   "extent": {
     "spatial": {

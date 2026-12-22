@@ -94,6 +94,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "sci:doi": "10.5067/ECOSTRESS/ECO2LSTE.001",
   "sci:citation": "Hook, S., Hulley, G. (2019). ECOSTRESS Land Surface Temperature and Emissivity Daily L2 Global 70 m V001 [Data set]. NASA EOSDIS Land Processes Distributed Active Archive Center\n",
   "eox:colorlegend": {
@@ -130,6 +133,12 @@
   "otherSources": [
     "ECOSTRESS"
   ],
+  "stats:items": {
+    "count": 1
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "NASA ECOSTRESS land surface temperature",
   "extent": {
     "spatial": {

@@ -118,7 +118,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Ship detections in EO data at major international harbours",
   "eodash:stories": {
@@ -167,6 +168,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 1004
+  },
+  "stats:collections": {
+    "count": 10
+  },
   "title": "Shipping Activity at Major Ports",
   "extent": {
     "spatial": {

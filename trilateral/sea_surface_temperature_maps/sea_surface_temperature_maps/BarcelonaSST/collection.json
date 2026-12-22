@@ -106,7 +106,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Sea surface temperature description",
   "eox:colorlegend": {
@@ -149,6 +150,9 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/sh_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3a2_sea_surface_temperature/chart.json",
+  "stats:items": {
+    "count": 313
+  },
   "title": "Sea surface temperature in Barcelona",
   "extent": {
     "spatial": {
@@ -186,7 +190,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 50311,
+      "file:size": 54670,
       "roles": [
         "collection-mirror"
       ]

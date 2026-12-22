@@ -108,6 +108,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Daily Nitrogen Dioxide",
   "eox:colorlegend": {
     "domain": [
@@ -156,6 +159,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/sh_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_NO2/chart.json",
+  "stats:items": {
+    "count": 390
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Air Quality (tropospheric NO2 concetrations)",
   "extent": {
     "spatial": {

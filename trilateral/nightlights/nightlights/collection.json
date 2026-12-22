@@ -257,6 +257,9 @@
       "title": "Nightlights from SUOMI-NPP"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "eodash:rasterform": {
     "jsonform": {
       "type": "object",
@@ -503,6 +506,12 @@
     "Suomi"
   ],
   "endpointtype": "VEDA_cog",
+  "stats:items": {
+    "count": 1074
+  },
+  "stats:collections": {
+    "count": 26
+  },
   "title": "Nightlights from SUOMI-NPP",
   "extent": {
     "spatial": {

@@ -72,6 +72,9 @@
       "title": "Carbon Dioxide from CCI RECCAP2"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/empty_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/GGI_CO2/chart.json",
   "subcode": "GGI_CO2",
@@ -93,6 +96,9 @@
   "satellite": [
     "Other"
   ],
+  "stats:items": {
+    "count": 0
+  },
   "title": "Venezuela (Bolivarian Republic of) - Greenhouse_gas_reconsiliation_CO2",
   "extent": {
     "spatial": {

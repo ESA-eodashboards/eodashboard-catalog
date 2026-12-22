@@ -31,7 +31,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eox:colorlegend": {
     "domain": [
@@ -89,6 +90,9 @@
     "Sentinel-3"
   ],
   "endpointtype": "WMS_OverwriteTimes",
+  "stats:items": {
+    "count": 92
+  },
   "title": "Land Surface Temperature (Sentinel-3 SLSTR L2)",
   "extent": {
     "spatial": {
@@ -132,7 +136,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 16971,
+      "file:size": 16938,
       "roles": [
         "collection-mirror"
       ]

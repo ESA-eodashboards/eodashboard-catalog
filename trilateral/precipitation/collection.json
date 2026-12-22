@@ -143,7 +143,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Monthly precipitation product",
   "eox:colorlegend": {
@@ -262,6 +263,12 @@
     "NPP",
     "JPSS-1"
   ],
+  "stats:items": {
+    "count": 54
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Precipitation from GSMaP",
   "extent": {
     "spatial": {
@@ -301,39 +308,39 @@
       "agriculture"
     ],
     "satellite": [
-      "DMSP-F11",
-      "GPM Core Observatory",
-      "NOAA-N18",
-      "NOAA-N16",
-      "ADEOS-II",
-      "DMSP-F13",
-      "Megha-Tropiques",
-      "DMSP-F14",
-      "Aqua",
-      "JPSS-1",
-      "NPP",
-      "NOAA-N19",
       "DWSS-1",
       "GCOM-W1",
-      "DMSP-F15",
-      "NOAA-N15",
-      "TRMM",
+      "DMSP-F11",
       "MetOp-A",
+      "JPSS-1",
+      "Megha-Tropiques",
+      "Aqua",
+      "GPM Core Observatory",
       "MetOp-B",
-      "NOAA-N17"
+      "DMSP-F15",
+      "NOAA-N16",
+      "DMSP-F14",
+      "TRMM",
+      "NOAA-N19",
+      "NPP",
+      "DMSP-F13",
+      "NOAA-N17",
+      "NOAA-N15",
+      "ADEOS-II",
+      "NOAA-N18"
     ],
     "sensor": [
-      "AMSR2",
-      "SSM/I",
-      "TBD",
-      "AMSU-A/MHS",
-      "AMSR",
       "AMSU-A/AMSU-B",
-      "AMSR-E",
-      "ATMS",
+      "TBD",
+      "AMSR",
       "GMI",
       "TMI",
-      "MADRAS"
+      "SSM/I",
+      "AMSR2",
+      "AMSU-A/MHS",
+      "MADRAS",
+      "AMSR-E",
+      "ATMS"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/PRCG_precipitation/PRCG_precipitation.jpg"

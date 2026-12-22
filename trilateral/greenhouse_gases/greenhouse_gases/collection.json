@@ -87,6 +87,9 @@
       "title": "Carbon Dioxide at city level from GOSAT"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "CO2 emissions over large cities [ppmv]",
   "eox:colorlegend": {
     "domain": [
@@ -137,6 +140,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 53
+  },
+  "stats:collections": {
+    "count": 7
+  },
   "title": "Carbon Dioxide at city level from GOSAT",
   "extent": {
     "spatial": {

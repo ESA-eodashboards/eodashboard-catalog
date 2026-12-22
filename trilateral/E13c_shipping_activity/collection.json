@@ -144,7 +144,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Ship detections in EO data at major international harbours",
   "eodash:stories": {
@@ -194,6 +195,12 @@
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/E13b_parked_airplanes/chart.json",
+  "stats:items": {
+    "count": 1004
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Shipping Activity at Major Ports",
   "extent": {
     "spatial": {
@@ -246,25 +253,25 @@
       "MSI"
     ],
     "cities": [
-      "Hamburg",
-      "San Francisco",
-      "Dunkirk",
+      "Los Angeles",
       "Suez ",
       "Genoa",
-      "Los Angeles",
-      "New York",
-      "Ghent",
+      "Hamburg",
+      "San Francisco",
       "Gdynia",
-      "Suez"
+      "Ghent",
+      "Suez",
+      "New York",
+      "Dunkirk"
     ],
     "countries": [
-      "EG",
-      "US",
-      "BE",
-      "DE",
       "IT",
+      "FR",
       "PL",
-      "FR"
+      "BE",
+      "EG",
+      "DE",
+      "US"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E13c_shipping_activity/E13c_shipping_activity.jpg"

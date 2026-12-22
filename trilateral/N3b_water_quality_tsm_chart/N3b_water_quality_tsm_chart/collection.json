@@ -57,6 +57,9 @@
       "title": "Total Suspended Matter concentration anomaly"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Total Suspended Matter anomaly time series",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3b_water_quality_tsm_chart/N3b_water_quality_tsm_chart.jpg",
   "themes": [
@@ -95,6 +98,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 4
+  },
   "title": "Total Suspended Matter concentration anomaly",
   "extent": {
     "spatial": {

@@ -121,7 +121,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:publications": [
     {
@@ -220,6 +221,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/sh_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/NPP_ocean_primary_productivity/chart.json",
+  "stats:items": {
+    "count": 276
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Ocean net primary production (BICEP)",
   "extent": {
     "spatial": {
@@ -273,15 +280,15 @@
       "water"
     ],
     "satellite": [
-      "OrbView-2",
+      "Aqua",
       "Envisat",
-      "Suomi",
-      "Aqua"
+      "OrbView-2",
+      "Suomi"
     ],
     "sensor": [
-      "MERIS",
-      "SeaWiFS",
       "VIIRS",
+      "SeaWiFS",
+      "MERIS",
       "MODIS"
     ],
     "thumbnail": [

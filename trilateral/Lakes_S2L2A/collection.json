@@ -108,7 +108,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:stories": {
     "lakes-climate": {
@@ -202,6 +203,12 @@
     "Sentinel-2"
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
+  "stats:items": {
+    "count": 695
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Lakes collection (Sentinel 2)",
   "extent": {
     "spatial": {

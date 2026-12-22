@@ -39,7 +39,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Daily Nitrogen Dioxide",
   "eox:colorlegend": {
@@ -89,6 +90,9 @@
   ],
   "proj:epsg": 3857,
   "endpointtype": "Sentinel Hub_byoc",
+  "stats:items": {
+    "count": 390
+  },
   "title": "Air Quality (tropospheric NO2 concetrations)",
   "extent": {
     "spatial": {
@@ -122,7 +126,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 58750,
+      "file:size": 64475,
       "roles": [
         "collection-mirror"
       ]

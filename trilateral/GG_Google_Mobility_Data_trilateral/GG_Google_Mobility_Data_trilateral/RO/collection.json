@@ -73,7 +73,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/empty_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/GG_people_mobility_reports/chart.json",
@@ -231,6 +232,9 @@
   "insituSources": [
     "Mobile"
   ],
+  "stats:items": {
+    "count": 0
+  },
   "title": "/ - GG_Google_Mobility_Data_trilateral",
   "extent": {
     "spatial": {

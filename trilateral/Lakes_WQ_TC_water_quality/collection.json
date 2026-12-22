@@ -106,6 +106,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "sci:citation": "European Commission Directorate-General Joint Research Centre. Lake Water Quality 2016-present (raster 300 m), global, 10-daily - version 1. \nhttps://land.copernicus.vgt.vito.be/geonetwork/srv/api/records/clms_global_lwq_300m_v1_10daily-nrt\n",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/Lakes_WQ_TC_water_quality/Lakes_WQ_TC_water_quality.jpg",
   "themes": [
@@ -128,6 +131,12 @@
   "satellite": [
     "Sentinel-3"
   ],
+  "stats:items": {
+    "count": 108
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Lake water quality (true color)",
   "extent": {
     "spatial": {

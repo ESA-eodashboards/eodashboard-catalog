@@ -111,7 +111,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:doi": "10.5067/OE8BDP5KU30Q",
   "sci:citation": "Petty, A. A., N. Kurtz, R. Kwok, T. Markus, T. A. Neumann, and N. Keeney. 2022. ICESat-2 L4 Monthly Gridded Sea Ice Thickness, Version 2. [Indicate subset used]. \nBoulder, Colorado USA. NASA National Snow and Ice Data Center Distributed Active Archive Center. \n",
@@ -159,6 +160,12 @@
   "eodash:mapProjection": {
     "name": "EPSG:5041",
     "def": "+proj=stere +lat_0=90 +lon_0=0 +k=0.994 +x_0=2000000 +y_0=2000000 +datum=WGS84 +units=m +no_defs +type=crs"
+  },
+  "stats:items": {
+    "count": 22
+  },
+  "stats:collections": {
+    "count": 1
   },
   "title": "Sea Ice Thickness (ICESat-2)",
   "extent": {

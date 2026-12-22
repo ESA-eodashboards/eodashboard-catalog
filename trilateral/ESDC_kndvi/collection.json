@@ -108,7 +108,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:publications": [
     {
@@ -157,6 +158,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/xcube_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/ESDC_kndvi/chart.json",
+  "stats:items": {
+    "count": 367
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Kernel NDVI (daily)",
   "extent": {
     "spatial": {

@@ -109,6 +109,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Yearly NO2 from NASA's OMI Aura [10^14 molecules/cm^2]",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N9_OMI_trno2-COG/N9_OMI_trno2-COG.jpg",
   "themes": [
@@ -133,6 +136,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/veda_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N9_OMI_trno2-COG/chart.json",
+  "stats:items": {
+    "count": 18
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Nitrogen Dioxide from OMI (Yearly)",
   "extent": {
     "spatial": {

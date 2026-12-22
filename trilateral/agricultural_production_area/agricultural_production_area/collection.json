@@ -27,6 +27,9 @@
       "title": "Agricultural production - area"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Agricultural production in Europe",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E10a2_agricultural_production_area/E10a2_agricultural_production_area.jpg",
   "themes": [
@@ -48,6 +51,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 29
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Agricultural production - area",
   "extent": {
     "spatial": {

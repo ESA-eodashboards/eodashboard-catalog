@@ -115,6 +115,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Percentage of sea ice coverage [%]",
   "eox:colorlegend": {
     "domain": [
@@ -166,6 +169,12 @@
       3314763.31,
       3314763.31
     ]
+  },
+  "stats:items": {
+    "count": 5110
+  },
+  "stats:collections": {
+    "count": 1
   },
   "title": "Sea ice concentration GCOM-W - Arctic",
   "extent": {

@@ -72,6 +72,9 @@
       "title": "Total Suspended Matter concentration anomaly"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/empty_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/N3b_water_quality_tsm_chart/chart.json",
   "subcode": "N3b_tsm",
@@ -110,6 +113,9 @@
     "GCOM-C",
     "Acqua"
   ],
+  "stats:items": {
+    "count": 0
+  },
   "title": "Kobe, TSM - N3b_water_quality_tsm_chart",
   "extent": {
     "spatial": {

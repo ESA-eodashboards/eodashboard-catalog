@@ -155,6 +155,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "sci:doi": "10.5281/zenodo.10841716",
   "sci:citation": "Zhu Deng, Philippe Ciais, Liting Hu, Martinez, A., Saunois, M., Thompson, R., & Frédéric Chevallier. (2024). Global greenhouse gas reconciliation 2022 [Data set]. Zenodo.\n",
   "subtitle": "CO2 from National greenhouse gas inventories (NGHGI) database",
@@ -176,6 +179,12 @@
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/GGI_CO2/chart.json",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Carbon Dioxide from CCI RECCAP2",
   "extent": {
     "spatial": {
@@ -218,56 +227,56 @@
       "Other"
     ],
     "cities": [
-      "China",
-      "Iran (Islamic Republic of)",
-      "Democratic Republic of the Congo",
-      "European Union (KP)",
-      "European Union (Convention)",
+      "Bangladesh",
       "Australia",
       "Canada",
       "Venezuela (Bolivarian Republic of)",
-      "Russian Federation",
-      "Kazakhstan",
-      "India",
-      "Nigeria",
-      "South Africa",
-      "United States of America",
-      "Colombia",
       "Brazil",
-      "Indonesia",
-      "Pakistan",
       "Mongolia",
+      "Iran (Islamic Republic of)",
+      "Argentina",
+      "Kazakhstan",
+      "United States of America",
+      "China",
+      "Thailand",
+      "Indonesia",
+      "European Union (Convention)",
+      "European Union (KP)",
+      "Pakistan",
       "Mexico",
       "Sudan",
-      "Thailand",
-      "Bangladesh",
-      "Argentina"
+      "Democratic Republic of the Congo",
+      "Russian Federation",
+      "Nigeria",
+      "Colombia",
+      "India",
+      "South Africa"
     ],
     "countries": [
-      "China",
-      "Iran (Islamic Republic of)",
-      "Democratic Republic of the Congo",
-      "European Union (KP)",
-      "European Union (Convention)",
+      "Bangladesh",
       "Australia",
       "Canada",
       "Venezuela (Bolivarian Republic of)",
-      "Russian Federation",
-      "Kazakhstan",
-      "India",
-      "Nigeria",
-      "South Africa",
-      "United States of America",
-      "Colombia",
       "Brazil",
-      "Indonesia",
-      "Pakistan",
       "Mongolia",
+      "Iran (Islamic Republic of)",
+      "Argentina",
+      "Kazakhstan",
+      "United States of America",
+      "China",
+      "Thailand",
+      "Indonesia",
+      "European Union (Convention)",
+      "European Union (KP)",
+      "Pakistan",
       "Mexico",
       "Sudan",
-      "Thailand",
-      "Bangladesh",
-      "Argentina"
+      "Democratic Republic of the Congo",
+      "Russian Federation",
+      "Nigeria",
+      "Colombia",
+      "India",
+      "South Africa"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/GGI_CO2/GGI_CO2.jpg"

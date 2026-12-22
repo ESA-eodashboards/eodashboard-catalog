@@ -25,7 +25,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:rasterform": {
     "jsonform": {
@@ -296,6 +297,9 @@
     "SMOS"
   ],
   "endpointtype": "xcube_zarr",
+  "stats:items": {
+    "count": 8
+  },
   "title": "Deforestation (CCI RECCAP2)",
   "extent": {
     "spatial": {
@@ -332,7 +336,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 14368,
+      "file:size": 14333,
       "roles": [
         "collection-mirror"
       ]

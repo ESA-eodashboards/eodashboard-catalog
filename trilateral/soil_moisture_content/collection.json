@@ -96,7 +96,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Soil moisture content",
   "eox:colorlegend": {
@@ -156,6 +157,12 @@
   "satellite": [
     "Other"
   ],
+  "stats:items": {
+    "count": 53
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Soil moisture content from GSMaP",
   "extent": {
     "spatial": {

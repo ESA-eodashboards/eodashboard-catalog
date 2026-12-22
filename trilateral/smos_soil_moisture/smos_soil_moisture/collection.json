@@ -24,7 +24,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:rasterform": {
     "jsonform": {
@@ -269,6 +270,9 @@
     "SMOS"
   ],
   "endpointtype": "xcube_zarr",
+  "stats:items": {
+    "count": 52
+  },
   "title": "SMOS Soil Moisture",
   "extent": {
     "spatial": {
@@ -296,7 +300,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 15349,
+      "file:size": 15316,
       "roles": [
         "collection-mirror"
       ]

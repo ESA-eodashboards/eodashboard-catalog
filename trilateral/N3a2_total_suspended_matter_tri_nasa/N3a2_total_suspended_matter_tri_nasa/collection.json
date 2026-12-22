@@ -52,6 +52,9 @@
       "title": "Total suspended matter maps from MODIS"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Total suspended matter maps",
   "eox:colorlegend": {
     "domain": [
@@ -94,6 +97,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 272
+  },
+  "stats:collections": {
+    "count": 3
+  },
   "title": "Total suspended matter maps from MODIS",
   "extent": {
     "spatial": {

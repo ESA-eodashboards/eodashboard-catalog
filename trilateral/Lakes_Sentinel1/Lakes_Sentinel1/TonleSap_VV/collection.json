@@ -78,7 +78,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "endpointtype": "Sentinel Hub WMS",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/Lakes_Sentinel1/thumbnail.jpg",
@@ -102,6 +103,9 @@
   "satellite": [
     "Sentinel-1"
   ],
+  "stats:items": {
+    "count": 16
+  },
   "title": "Tonlé Sap (S1-VV)",
   "extent": {
     "spatial": {
@@ -135,7 +139,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 14840,
+      "file:size": 14792,
       "roles": [
         "collection-mirror"
       ]

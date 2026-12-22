@@ -18,7 +18,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/Modis_SNPP_2023/Modis_SNPP_2023.jpg",
   "themes": [
@@ -40,6 +41,9 @@
     "Aqua"
   ],
   "endpointtype": "tipg",
+  "stats:items": {
+    "count": 365
+  },
   "title": "Active Fires (MODIS)",
   "extent": {
     "spatial": {
@@ -76,7 +80,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 52386,
+      "file:size": 53420,
       "roles": [
         "collection-mirror"
       ]

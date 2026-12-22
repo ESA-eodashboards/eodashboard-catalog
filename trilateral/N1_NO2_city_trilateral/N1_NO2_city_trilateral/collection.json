@@ -127,6 +127,9 @@
       "title": "Nitrogen Dioxide at City level"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Total Column NO2 averaged over a 50x50 sqkm area",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_NO2_trilateral/N1_NO2_city_trilateral.jpg",
   "themes": [
@@ -150,6 +153,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 11
+  },
   "title": "Nitrogen Dioxide at City level",
   "extent": {
     "spatial": {

@@ -99,7 +99,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eox:colorlegend": {
     "domain": [
@@ -156,6 +157,12 @@
   "satellite": [
     "Sentinel-3"
   ],
+  "stats:items": {
+    "count": 92
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Land Surface Temperature (Sentinel-3 SLSTR L2)",
   "extent": {
     "spatial": {

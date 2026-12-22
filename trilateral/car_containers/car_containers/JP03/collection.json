@@ -74,7 +74,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/empty_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/E9_car_containers/chart.json",
@@ -124,6 +125,9 @@
     "ALOS-2",
     "Sentinel-1"
   ],
+  "stats:items": {
+    "count": 39
+  },
   "title": "Nagoya",
   "extent": {
     "spatial": {
@@ -186,7 +190,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 15153,
+      "file:size": 15105,
       "roles": [
         "collection-mirror"
       ]

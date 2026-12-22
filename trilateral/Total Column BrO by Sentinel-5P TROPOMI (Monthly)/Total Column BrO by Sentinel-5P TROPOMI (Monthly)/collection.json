@@ -31,7 +31,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eox:colorlegend": {
     "domain": [
@@ -339,6 +340,9 @@
   ],
   "proj:epsg": 3857,
   "endpointtype": "Sentinel Hub_byoc",
+  "stats:items": {
+    "count": 95
+  },
   "title": "Total Column BrO by Sentinel-5P TROPOMI (Monthly)",
   "extent": {
     "spatial": {
@@ -366,7 +370,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 27951,
+      "file:size": 29258,
       "roles": [
         "collection-mirror"
       ]

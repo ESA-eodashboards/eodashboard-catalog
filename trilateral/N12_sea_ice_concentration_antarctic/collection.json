@@ -136,6 +136,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "eox:colorlegend": {
     "domain": [
       50,
@@ -186,6 +189,12 @@
       3299207.53,
       3333134.03
     ]
+  },
+  "stats:items": {
+    "count": 5110
+  },
+  "stats:collections": {
+    "count": 1
   },
   "title": "Sea ice concentration GCOM-W - Antarctic",
   "extent": {

@@ -98,6 +98,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Normalized Difference Vegetation Index",
   "eox:colorlegend": {
     "domain": [
@@ -134,6 +137,12 @@
   "satellite": [
     "GCOM-C"
   ],
+  "stats:items": {
+    "count": 51
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Normalized Difference Vegetation Index",
   "extent": {
     "spatial": {

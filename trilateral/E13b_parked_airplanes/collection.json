@@ -157,7 +157,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Grounded airplanes during the novel coronavirus pandemic",
   "eodash:stories": {
@@ -213,6 +214,12 @@
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/E13b_parked_airplanes/chart.json",
+  "stats:items": {
+    "count": 781
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Parked Airplanes",
   "extent": {
     "spatial": {
@@ -262,43 +269,43 @@
       "covid-19"
     ],
     "satellite": [
-      "Sentinel-1",
       "ALOS-2",
+      "Sentinel-1",
       "PlanetScope",
       "Sentinel-2"
     ],
     "sensor": [
-      "C-SAR",
-      "MSI",
+      "PALSAR-2",
       "PSB.SD",
-      "PALSAR-2"
+      "MSI",
+      "C-SAR"
     ],
     "cities": [
-      "Ontario",
-      "San Francisco",
-      "Buchannan",
-      "Marin",
-      "Paris",
-      "Oakland",
-      "Beijing",
+      "San Jose",
+      "Los Angeles",
+      "Narita",
       "Napa",
+      "Marin",
+      "Beijing",
       "Hayward",
       "Beijing Daxing",
-      "Los Angeles",
-      "New York",
-      "San Jose",
+      "Paris",
+      "Buchannan",
+      "Ontario",
       "Newark",
+      "San Francisco",
       "Heathrow",
-      "Narita",
-      "Rome"
+      "New York",
+      "Rome",
+      "Oakland"
     ],
     "countries": [
-      "GB",
-      "JP",
-      "US",
       "IT",
+      "JP",
       "FR",
-      "CN"
+      "CN",
+      "GB",
+      "US"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E13b_parked_airplanes/E13b_parked_airplanes.jpg"

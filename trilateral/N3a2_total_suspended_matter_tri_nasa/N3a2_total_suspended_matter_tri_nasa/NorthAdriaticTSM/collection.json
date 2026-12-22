@@ -71,7 +71,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subcode": "N3a2_tsm_nasa",
   "subtitle": "Total suspended matter maps",
@@ -113,6 +114,9 @@
   "satellite": [
     "Acqua"
   ],
+  "stats:items": {
+    "count": 106
+  },
   "title": "North Adriatic - N3a2_total_suspended_matter_tri_nasa",
   "extent": {
     "spatial": {
@@ -146,7 +150,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 17678,
+      "file:size": 17658,
       "roles": [
         "collection-mirror"
       ]

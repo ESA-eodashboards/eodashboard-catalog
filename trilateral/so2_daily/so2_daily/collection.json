@@ -39,7 +39,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Global daily SO2",
   "eox:colorlegend": {
@@ -84,6 +85,9 @@
   ],
   "proj:epsg": 3857,
   "endpointtype": "Sentinel Hub_byoc",
+  "stats:items": {
+    "count": 2595
+  },
   "title": "Sulfur Dioxide observed by Sentinel-5p TROPOMI",
   "extent": {
     "spatial": {
@@ -117,7 +121,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 283346,
+      "file:size": 323115,
       "roles": [
         "collection-mirror"
       ]

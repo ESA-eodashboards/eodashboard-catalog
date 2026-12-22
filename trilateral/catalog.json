@@ -35,18 +35,18 @@
         "C-SAR"
       ],
       "cities": [
-        "Arcadia",
-        "Beijing",
-        "Singapore",
         "Los Angeles",
-        "Palm Springs",
-        "Nagoya"
+        "Beijing",
+        "Arcadia",
+        "Singapore",
+        "Nagoya",
+        "Palm Springs"
       ],
       "countries": [
-        "JP",
         "SG",
-        "CN",
-        "US"
+        "JP",
+        "US",
+        "CN"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E9_car_containers/E9_car_containers.jpg"
@@ -63,7 +63,38 @@
       "agency": [
         "JAXA",
         "ESA"
-      ]
+      ],
+      "stats": {
+        "car_containers": {
+          "items": 227,
+          "locations": {
+            "CN03": {
+              "items": 59
+            },
+            "JP03": {
+              "items": 39
+            },
+            "SG01": {
+              "items": 9
+            },
+            "US021": {
+              "items": 66
+            },
+            "US050": {
+              "items": 11
+            },
+            "US051": {
+              "items": 25
+            },
+            "US052": {
+              "items": 0
+            },
+            "US053": {
+              "items": 18
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -97,7 +128,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "NO2_daily": {
+          "items": 390
+        }
+      }
     },
     {
       "rel": "child",
@@ -141,7 +177,12 @@
       ],
       "insituSources": [
         "TCCON"
-      ]
+      ],
+      "stats": {
+        "methane_monitoring": {
+          "items": 392
+        }
+      }
     },
     {
       "rel": "child",
@@ -177,7 +218,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "CO_3_daily": {
+          "items": 2654
+        }
+      }
     },
     {
       "rel": "child",
@@ -211,7 +257,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "so2_daily": {
+          "items": 2595
+        }
+      }
     },
     {
       "rel": "child",
@@ -245,7 +296,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "N1_NO2_monthly": {
+          "items": 93
+        }
+      }
     },
     {
       "rel": "child",
@@ -279,7 +335,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "N1_NO2_diff_monthly": {
+          "items": 105
+        }
+      }
     },
     {
       "rel": "child",
@@ -304,26 +365,26 @@
         "TROPOMI"
       ],
       "cities": [
-        "San Francisco",
-        "Paris",
-        "Madrid",
-        "Beijing",
-        "Mumbai",
-        "Milan",
-        "Tokyo",
-        "New Delhi",
         "Los Angeles",
+        "Mumbai",
+        "Beijing",
+        "Tokyo",
+        "Madrid",
+        "Paris",
+        "San Francisco",
+        "New Delhi",
         "New York",
-        "Rome"
+        "Rome",
+        "Milan"
       ],
       "countries": [
-        "JP",
-        "ES",
-        "IN",
-        "US",
         "IT",
+        "JP",
         "FR",
-        "CN"
+        "CN",
+        "IN",
+        "ES",
+        "US"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_NO2_trilateral/N1_NO2_city_trilateral.jpg"
@@ -336,7 +397,47 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "N1_NO2_city_trilateral": {
+          "items": 0,
+          "locations": {
+            "CN01": {
+              "items": 0
+            },
+            "ES01": {
+              "items": 0
+            },
+            "FR01": {
+              "items": 0
+            },
+            "IN01": {
+              "items": 0
+            },
+            "IN02": {
+              "items": 0
+            },
+            "IT01": {
+              "items": 0
+            },
+            "IT05": {
+              "items": 0
+            },
+            "JP01": {
+              "items": 0
+            },
+            "US01": {
+              "items": 0
+            },
+            "US02": {
+              "items": 0
+            },
+            "US03": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -371,7 +472,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "N2_CO2_mean": {
+          "items": 2496
+        }
+      }
     },
     {
       "rel": "child",
@@ -406,7 +512,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "N2_CO2_diff": {
+          "items": 2496
+        }
+      }
     },
     {
       "rel": "child",
@@ -438,7 +549,12 @@
       ],
       "otherSources": [
         "Multi-sensors"
-      ]
+      ],
+      "stats": {
+        "facebook_population_density": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -473,7 +589,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "N9_OMI_trno2-COG": {
+          "items": 18
+        }
+      }
     },
     {
       "rel": "child",
@@ -519,7 +640,12 @@
       "agency": [
         "NASA",
         "ESA"
-      ]
+      ],
+      "stats": {
+        "ocean_primary_productivity": {
+          "items": 276
+        }
+      }
     },
     {
       "rel": "child",
@@ -557,7 +683,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "net_primary_production": {
+          "items": 12
+        }
+      }
     },
     {
       "rel": "child",
@@ -596,6 +727,11 @@
       "eodash:mapProjection": {
         "name": "EPSG:5041",
         "def": "+proj=stere +lat_0=90 +lon_0=0 +k=0.994 +x_0=2000000 +y_0=2000000 +datum=WGS84 +units=m +no_defs +type=crs"
+      },
+      "stats": {
+        "SITI_IS2SITMOGR4-cog": {
+          "items": 22
+        }
       }
     },
     {
@@ -629,7 +765,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "nceo_africa_2017": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -660,7 +801,12 @@
       ],
       "otherSources": [
         "Multi-sensors"
-      ]
+      ],
+      "stats": {
+        "grdi-v1-built": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -693,7 +839,12 @@
       ],
       "otherSources": [
         "Multi-sensors"
-      ]
+      ],
+      "stats": {
+        "grdi-v1-raster": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -724,7 +875,12 @@
       ],
       "otherSources": [
         "Multi-sensors"
-      ]
+      ],
+      "stats": {
+        "grdi-shdi-raster": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -757,7 +913,12 @@
       ],
       "otherSources": [
         "Multi-sensors"
-      ]
+      ],
+      "stats": {
+        "grdi-vnl-slope-raster": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -790,7 +951,12 @@
       ],
       "otherSources": [
         "Multi-sensors"
-      ]
+      ],
+      "stats": {
+        "grdi-vnl-raster": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -821,7 +987,12 @@
       ],
       "otherSources": [
         "Multi-sensors"
-      ]
+      ],
+      "stats": {
+        "grdi-filled-missing-values-count": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -855,7 +1026,12 @@
       ],
       "otherSources": [
         "Multi-sensors"
-      ]
+      ],
+      "stats": {
+        "grdi-imr-raster": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -886,7 +1062,12 @@
       ],
       "otherSources": [
         "Multi-sensors"
-      ]
+      ],
+      "stats": {
+        "grdi-cdr-raster": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -921,7 +1102,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "N10_OMSO2PCA-COG": {
+          "items": 17
+        }
+      }
     },
     {
       "rel": "child",
@@ -960,6 +1146,11 @@
       "eodash:mapProjection": {
         "name": "EPSG:3413",
         "def": "+proj=stere +lat_0=90 +lat_ts=70 +lon_0=-45 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs"
+      },
+      "stats": {
+        "sea_ice_thickness_envisat": {
+          "items": 69
+        }
       }
     },
     {
@@ -999,6 +1190,11 @@
       "eodash:mapProjection": {
         "name": "EPSG:3413",
         "def": "+proj=stere +lat_0=90 +lat_ts=70 +lon_0=-45 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs"
+      },
+      "stats": {
+        "sea_ice_thickness_cryosat": {
+          "items": 48
+        }
       }
     },
     {
@@ -1029,7 +1225,12 @@
       ],
       "insituSources": [
         "Other"
-      ]
+      ],
+      "stats": {
+        "population_density": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -1063,7 +1264,15 @@
       ],
       "agency": [
         "DLR"
-      ]
+      ],
+      "stats": {
+        "WSF_world_settlement_footprint_2019": {
+          "items": 1
+        },
+        "world_settlement_footprint": {
+          "items": 31
+        }
+      }
     },
     {
       "rel": "child",
@@ -1106,6 +1315,11 @@
           3299207.53,
           3333134.03
         ]
+      },
+      "stats": {
+        "N12_sea_ice_concentration_antarctic": {
+          "items": 5110
+        }
       }
     },
     {
@@ -1150,6 +1364,11 @@
           3314763.31,
           3314763.31
         ]
+      },
+      "stats": {
+        "N12_1_sea_ice_concentration_arctic": {
+          "items": 5110
+        }
       }
     },
     {
@@ -1182,7 +1401,12 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "ndvi": {
+          "items": 51
+        }
+      }
     },
     {
       "rel": "child",
@@ -1217,7 +1441,12 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "N11_ocean_primary_productivity": {
+          "items": 103
+        }
+      }
     },
     {
       "rel": "child",
@@ -1246,7 +1475,12 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "soil_moisture_anomaly": {
+          "items": 53
+        }
+      }
     },
     {
       "rel": "child",
@@ -1276,7 +1510,12 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "precipitation_anomaly": {
+          "items": 54
+        }
+      }
     },
     {
       "rel": "child",
@@ -1352,7 +1591,12 @@
         "CNES",
         "ISRO",
         "DoD"
-      ]
+      ],
+      "stats": {
+        "precipitation": {
+          "items": 54
+        }
+      }
     },
     {
       "rel": "child",
@@ -1393,7 +1637,20 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "agricultural_production_productive_area": {
+          "items": 16,
+          "locations": {
+            "DE11": {
+              "items": 0
+            },
+            "ES8": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1432,7 +1689,17 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "agricultural_production_area": {
+          "items": 29,
+          "locations": {
+            "DE11": {
+              "items": 29
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1461,16 +1728,16 @@
       ],
       "cities": [
         "Region de Murcia",
-        "Cataluna",
-        "Extremadura",
         "Comunidad de Madrid",
         "Comunidad Foral de Navarra",
-        "Andalucia",
         "Comunidad Valenciana",
-        "Castilla-La Mancha",
-        "Aragon",
         "La Rioja",
-        "Castilla y Leon"
+        "Castilla-La Mancha",
+        "Extremadura",
+        "Castilla y Leon",
+        "Aragon",
+        "Cataluna",
+        "Andalucia"
       ],
       "countries": [
         "ES"
@@ -1487,7 +1754,80 @@
         "ESA",
         "NASA",
         "USGS"
-      ]
+      ],
+      "stats": {
+        "harvested_parcels_evolution": {
+          "items": 0,
+          "locations": {
+            "ES22a": {
+              "items": 0
+            },
+            "ES22b": {
+              "items": 0
+            },
+            "ES23a": {
+              "items": 0
+            },
+            "ES23b": {
+              "items": 0
+            },
+            "ES24a": {
+              "items": 0
+            },
+            "ES24b": {
+              "items": 0
+            },
+            "ES30a": {
+              "items": 0
+            },
+            "ES30b": {
+              "items": 0
+            },
+            "ES41a": {
+              "items": 0
+            },
+            "ES41b": {
+              "items": 0
+            },
+            "ES42a": {
+              "items": 0
+            },
+            "ES42b": {
+              "items": 0
+            },
+            "ES43a": {
+              "items": 0
+            },
+            "ES43b": {
+              "items": 0
+            },
+            "ES51a": {
+              "items": 0
+            },
+            "ES51b": {
+              "items": 0
+            },
+            "ES52a": {
+              "items": 0
+            },
+            "ES52b": {
+              "items": 0
+            },
+            "ES61a": {
+              "items": 0
+            },
+            "ES61b": {
+              "items": 0
+            },
+            "ES62a": {
+              "items": 0
+            },
+            "ES62b": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1521,9 +1861,9 @@
       ],
       "cities": [
         "Colusa",
-        "Glenn (GCOM-C)",
+        "Glenn",
         "Yolo",
-        "Glenn"
+        "Glenn (GCOM-C)"
       ],
       "countries": [
         "US"
@@ -1541,7 +1881,29 @@
         "USGS",
         "JAXA",
         "ESA"
-      ]
+      ],
+      "stats": {
+        "rice_planting": {
+          "items": 1299,
+          "locations": {
+            "US05": {
+              "items": 52
+            },
+            "US06": {
+              "items": 52
+            },
+            "US07": {
+              "items": 52
+            },
+            "US08": {
+              "items": 633
+            },
+            "US09": {
+              "items": 510
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1566,20 +1928,20 @@
         "TANSO-CAI"
       ],
       "cities": [
-        "Beijing",
-        "Mumbai",
-        "Tokyo",
-        "New Delhi",
-        "New York",
         "Dhaka",
-        "Shanghai"
+        "Mumbai",
+        "Beijing",
+        "Tokyo",
+        "Shanghai",
+        "New Delhi",
+        "New York"
       ],
       "countries": [
-        "BD",
         "JP",
+        "CN",
         "IN",
-        "US",
-        "CN"
+        "BD",
+        "US"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N2_greenhouse_gases/N2_greenhouse_gases.jpg"
@@ -1593,7 +1955,35 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "greenhouse_gases": {
+          "items": 53,
+          "locations": {
+            "BD01": {
+              "items": 8
+            },
+            "CN01": {
+              "items": 8
+            },
+            "CN02": {
+              "items": 7
+            },
+            "IN01": {
+              "items": 7
+            },
+            "IN02": {
+              "items": 8
+            },
+            "JP01": {
+              "items": 8
+            },
+            "US01": {
+              "items": 7
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1618,8 +2008,8 @@
         "Paraná"
       ],
       "countries": [
-        "US",
-        "BR"
+        "BR",
+        "US"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/VITS_vegetation_index_timeseries/VITS_vegetation_index_timeseries.jpg"
@@ -1630,7 +2020,20 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "vegetation_index_timeseries": {
+          "items": 0,
+          "locations": {
+            "BR04": {
+              "items": 0
+            },
+            "US10": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1655,8 +2058,8 @@
         "Paraná"
       ],
       "countries": [
-        "US",
-        "BR"
+        "BR",
+        "US"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/SMCTS_soil_moisture_timeseries/SMCTS_soil_moisture_timeseries.jpg"
@@ -1667,7 +2070,20 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "soil_moisture_timeseries": {
+          "items": 0,
+          "locations": {
+            "BR04": {
+              "items": 0
+            },
+            "US10": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1692,8 +2108,8 @@
         "Paraná"
       ],
       "countries": [
-        "US",
-        "BR"
+        "BR",
+        "US"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/PRCTS_precipitation_timeseries/PRCTS_precipitation_timeseries.jpg"
@@ -1705,7 +2121,20 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "precipitation_timeseries": {
+          "items": 0,
+          "locations": {
+            "BR04": {
+              "items": 0
+            },
+            "US10": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1743,7 +2172,17 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "lake_water_extent": {
+          "items": 0,
+          "locations": {
+            "SE24": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1781,7 +2220,17 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "lake_water_level": {
+          "items": 0,
+          "locations": {
+            "SE24": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1804,19 +2253,19 @@
         "OLI"
       ],
       "cities": [
-        "Balaton Lake",
         "Biwa Lake",
+        "Vänern Lake",
+        "Balaton Lake",
         "Aral Lake",
-        "Tonlé Sap Lake",
-        "Vänern Lake"
+        "Tonlé Sap Lake"
       ],
       "countries": [
-        "SW",
-        "UZ",
         "JP",
+        "SW",
         "KZ",
-        "KH",
-        "HU"
+        "HU",
+        "UZ",
+        "KH"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/NLK_lakes/thumbnail.jpg"
@@ -1834,7 +2283,29 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "NLK_lakes": {
+          "items": 2101,
+          "locations": {
+            "NLK_lake_aral": {
+              "items": 1402
+            },
+            "NLK_lake_biwa": {
+              "items": 70
+            },
+            "NLK_lake_tonle_sap": {
+              "items": 324
+            },
+            "NLK_lake_vanern": {
+              "items": 131
+            },
+            "NLK_lake_balaton": {
+              "items": 174
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1867,7 +2338,35 @@
       "agency": [
         "European Commission",
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Lakes_S2L2A": {
+          "items": 695,
+          "locations": {
+            "Tulare": {
+              "items": 20
+            },
+            "Aral": {
+              "items": 73
+            },
+            "Biwa": {
+              "items": 46
+            },
+            "Colorado": {
+              "items": 347
+            },
+            "Tonle_sap": {
+              "items": 76
+            },
+            "Vanern": {
+              "items": 48
+            },
+            "Balaton": {
+              "items": 85
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1907,7 +2406,12 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "Lakes_ALOS2": {
+          "items": 12
+        }
+      }
     },
     {
       "rel": "child",
@@ -1941,7 +2445,17 @@
       "agency": [
         "European Commission",
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Lakes_Sentinel1": {
+          "items": 16,
+          "locations": {
+            "TonleSap_VV": {
+              "items": 16
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -1971,7 +2485,29 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Lakes_SWT_surface_water_temperature": {
+          "items": 12885,
+          "locations": {
+            "Aral": {
+              "items": 3283
+            },
+            "Biwa": {
+              "items": 1063
+            },
+            "Tonle_sap": {
+              "items": 2828
+            },
+            "Vanern": {
+              "items": 3160
+            },
+            "Balaton": {
+              "items": 2551
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2005,7 +2541,12 @@
       "agency": [
         "European Commission",
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Lakes_WQ_TC_water_quality": {
+          "items": 108
+        }
+      }
     },
     {
       "rel": "child",
@@ -2041,7 +2582,12 @@
       "agency": [
         "European Commission",
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Lakes_WQ_TURB_water_turbidity": {
+          "items": 108
+        }
+      }
     },
     {
       "rel": "child",
@@ -2070,7 +2616,12 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "soil_moisture_content": {
+          "items": 53
+        }
+      }
     },
     {
       "rel": "child",
@@ -2102,7 +2653,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "solar_induced_chlorophyll_fluorescence": {
+          "items": 3
+        }
+      }
     },
     {
       "rel": "child",
@@ -2135,7 +2691,89 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "nightlights": {
+          "items": 1074,
+          "locations": {
+            "IT01": {
+              "items": 39
+            },
+            "JP01": {
+              "items": 54
+            },
+            "SG01": {
+              "items": 39
+            },
+            "IT02": {
+              "items": 39
+            },
+            "FR01": {
+              "items": 39
+            },
+            "JP02": {
+              "items": 39
+            },
+            "FR02": {
+              "items": 39
+            },
+            "ES01": {
+              "items": 39
+            },
+            "GB01": {
+              "items": 39
+            },
+            "PE01": {
+              "items": 39
+            },
+            "JP03": {
+              "items": 39
+            },
+            "JP04": {
+              "items": 39
+            },
+            "DE01": {
+              "items": 39
+            },
+            "BE01": {
+              "items": 54
+            },
+            "IT03": {
+              "items": 39
+            },
+            "PL01": {
+              "items": 39
+            },
+            "JP05": {
+              "items": 39
+            },
+            "FR03": {
+              "items": 54
+            },
+            "BD01": {
+              "items": 39
+            },
+            "LK01": {
+              "items": 39
+            },
+            "CN01": {
+              "items": 54
+            },
+            "ES02": {
+              "items": 39
+            },
+            "NZ01": {
+              "items": 39
+            },
+            "NL01": {
+              "items": 39
+            },
+            "JP06": {
+              "items": 39
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2172,7 +2810,12 @@
       ],
       "insituSources": [
         "Other"
-      ]
+      ],
+      "stats": {
+        "N6_geoglam": {
+          "items": 58
+        }
+      }
     },
     {
       "rel": "child",
@@ -2207,7 +2850,12 @@
       ],
       "otherSources": [
         "ERA5"
-      ]
+      ],
+      "stats": {
+        "windu_ERA5-SingleLevel_100m_GLOBAL": {
+          "items": 365
+        }
+      }
     },
     {
       "rel": "child",
@@ -2242,7 +2890,12 @@
       ],
       "otherSources": [
         "ERA5"
-      ]
+      ],
+      "stats": {
+        "windv_ERA5-SingleLevel_100m_GLOBAL": {
+          "items": 365
+        }
+      }
     },
     {
       "rel": "child",
@@ -2273,13 +2926,13 @@
       ],
       "cities": [
         "Kobe, TSM",
-        "Venice",
         "Nagoya, TSM",
+        "Venice",
         "Tokyo, TSM"
       ],
       "countries": [
-        "JP",
-        "IT"
+        "IT",
+        "JP"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3b_water_quality_tsm_chart/N3b_water_quality_tsm_chart.jpg"
@@ -2303,7 +2956,26 @@
         "ESA",
         "JAXA",
         "NASA"
-      ]
+      ],
+      "stats": {
+        "N3b_water_quality_tsm_chart": {
+          "items": 0,
+          "locations": {
+            "IT10": {
+              "items": 0
+            },
+            "JP05": {
+              "items": 0
+            },
+            "JP06": {
+              "items": 0
+            },
+            "JP07": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2333,16 +3005,16 @@
         "MODIS"
       ],
       "cities": [
-        "Tokyo, chl-a",
-        "Kobe, chl-a",
-        "Venice",
         "Nagoya, chl-a",
-        "New York"
+        "Kobe, chl-a",
+        "New York",
+        "Tokyo, chl-a",
+        "Venice"
       ],
       "countries": [
-        "US",
+        "IT",
         "JP",
-        "IT"
+        "US"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3b_water_quality_chl_chart/N3b_water_quality_chl_chart.jpg"
@@ -2366,7 +3038,29 @@
         "ESA",
         "JAXA",
         "NASA"
-      ]
+      ],
+      "stats": {
+        "N3b_water_quality_chl_chart": {
+          "items": 0,
+          "locations": {
+            "IT6": {
+              "items": 0
+            },
+            "JP01": {
+              "items": 0
+            },
+            "JP02": {
+              "items": 0
+            },
+            "JP04": {
+              "items": 0
+            },
+            "US04": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2404,7 +3098,32 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "N3a2_chl_concentration_tri_esa": {
+          "items": 1878,
+          "locations": {
+            "NorthAdriatic": {
+              "items": 313
+            },
+            "RhoneDelta": {
+              "items": 313
+            },
+            "Barcelona": {
+              "items": 313
+            },
+            "DanubeDelta": {
+              "items": 313
+            },
+            "TagusDelta": {
+              "items": 313
+            },
+            "ElbeDelta": {
+              "items": 313
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2441,7 +3160,26 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "N3a2_chl_concentration_tri_jaxa": {
+          "items": 1360,
+          "locations": {
+            "NorthAdriatic": {
+              "items": 370
+            },
+            "JP01": {
+              "items": 318
+            },
+            "JP04": {
+              "items": 331
+            },
+            "JP02": {
+              "items": 341
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2465,13 +3203,13 @@
         "MODIS"
       ],
       "cities": [
+        "New York",
         "San Francisco",
-        "North Adriatic",
-        "New York"
+        "North Adriatic"
       ],
       "countries": [
-        "US",
-        "IT"
+        "IT",
+        "US"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3a2_chl_concentration_tri/thumbnail.jpg"
@@ -2487,7 +3225,23 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "N3a2_chl_concentration_tri_nasa": {
+          "items": 281,
+          "locations": {
+            "NorthAdriaticCHL": {
+              "items": 108
+            },
+            "US03": {
+              "items": 59
+            },
+            "US04": {
+              "items": 114
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2525,7 +3279,26 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "N3a2_total_suspended_matter_tri_esa": {
+          "items": 1250,
+          "locations": {
+            "NorthAdriaticTSM": {
+              "items": 311
+            },
+            "RhoneDeltaTSM": {
+              "items": 313
+            },
+            "BarcelonaTSM": {
+              "items": 313
+            },
+            "DanubeDeltaTSM": {
+              "items": 313
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2562,7 +3335,26 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "N3a2_total_suspended_matter_tri_jaxa": {
+          "items": 1381,
+          "locations": {
+            "NorthAdriatic": {
+              "items": 365
+            },
+            "JP01": {
+              "items": 321
+            },
+            "JP04": {
+              "items": 339
+            },
+            "JP02": {
+              "items": 356
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2586,13 +3378,13 @@
         "MODIS"
       ],
       "cities": [
+        "New York",
         "San Francisco",
-        "North Adriatic",
-        "New York"
+        "North Adriatic"
       ],
       "countries": [
-        "US",
-        "IT"
+        "IT",
+        "US"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3a2_total_suspended_matter_tri/thumbnail.jpg"
@@ -2608,7 +3400,23 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "N3a2_total_suspended_matter_tri_nasa": {
+          "items": 272,
+          "locations": {
+            "NorthAdriaticTSM": {
+              "items": 106
+            },
+            "US03SPM": {
+              "items": 58
+            },
+            "US04TSM": {
+              "items": 108
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2645,7 +3453,32 @@
       "agency": [
         "European Commission",
         "ECMWF"
-      ]
+      ],
+      "stats": {
+        "sea_surface_temperature_maps": {
+          "items": 1878,
+          "locations": {
+            "NorthAdriaticSST": {
+              "items": 313
+            },
+            "RhoneDeltaSST": {
+              "items": 313
+            },
+            "BarcelonaSST": {
+              "items": 313
+            },
+            "DanubeDeltaSST": {
+              "items": 313
+            },
+            "TagusDelta": {
+              "items": 313
+            },
+            "ElbeDelta": {
+              "items": 313
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -2679,7 +3512,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "N1_NO2_jaxa": {
+          "items": 3
+        }
+      }
     },
     {
       "rel": "child",
@@ -2715,7 +3553,12 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "N2_CO2_jaxa_gosat": {
+          "items": 3
+        }
+      }
     },
     {
       "rel": "child",
@@ -2751,7 +3594,12 @@
       ],
       "agency": [
         "European Commission"
-      ]
+      ],
+      "stats": {
+        "GHS-BUILT-S-R2023A": {
+          "items": 12
+        }
+      }
     },
     {
       "rel": "child",
@@ -2784,7 +3632,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_1_AGC_LVOD_amazonia_methods_mean_crop": {
+          "items": 9
+        }
+      }
     },
     {
       "rel": "child",
@@ -2817,7 +3670,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_2_AGC_LVOD_amazonia_smooth_max_crop": {
+          "items": 9
+        }
+      }
     },
     {
       "rel": "child",
@@ -2850,7 +3708,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_3_AGC_LVOD_amazonia_smooth_mean_crop": {
+          "items": 9
+        }
+      }
     },
     {
       "rel": "child",
@@ -2883,7 +3746,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_4_AGC_LVOD_amazonia_trend_mean_crop": {
+          "items": 9
+        }
+      }
     },
     {
       "rel": "child",
@@ -2916,7 +3784,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_5_SF_biomass_growth": {
+          "items": 8
+        }
+      }
     },
     {
       "rel": "child",
@@ -2949,7 +3822,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_6_deforested_biomass": {
+          "items": 8
+        }
+      }
     },
     {
       "rel": "child",
@@ -2982,7 +3860,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_7_degraded_biomass": {
+          "items": 8
+        }
+      }
     },
     {
       "rel": "child",
@@ -3015,7 +3898,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_8_edge_biomass_change": {
+          "items": 8
+        }
+      }
     },
     {
       "rel": "child",
@@ -3048,7 +3936,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_9_intact_biomass_change_methods_mean": {
+          "items": 8
+        }
+      }
     },
     {
       "rel": "child",
@@ -3081,7 +3974,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_10_intact_biomass_change_smooth_max": {
+          "items": 8
+        }
+      }
     },
     {
       "rel": "child",
@@ -3114,7 +4012,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_11_intact_biomass_change_smooth_mean": {
+          "items": 8
+        }
+      }
     },
     {
       "rel": "child",
@@ -3147,7 +4050,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "RECCAP2_12_intact_biomass_change_trend_mean": {
+          "items": 8
+        }
+      }
     },
     {
       "rel": "child",
@@ -3168,56 +4076,56 @@
         "Other"
       ],
       "cities": [
-        "China",
-        "Iran (Islamic Republic of)",
-        "Democratic Republic of the Congo",
-        "European Union (KP)",
-        "European Union (Convention)",
+        "Bangladesh",
         "Australia",
         "Canada",
         "Venezuela (Bolivarian Republic of)",
-        "Russian Federation",
-        "Kazakhstan",
-        "India",
-        "Nigeria",
-        "South Africa",
-        "United States of America",
-        "Colombia",
         "Brazil",
-        "Indonesia",
-        "Pakistan",
         "Mongolia",
+        "Iran (Islamic Republic of)",
+        "Argentina",
+        "Kazakhstan",
+        "United States of America",
+        "China",
+        "Thailand",
+        "Indonesia",
+        "European Union (Convention)",
+        "European Union (KP)",
+        "Pakistan",
         "Mexico",
         "Sudan",
-        "Thailand",
-        "Bangladesh",
-        "Argentina"
+        "Democratic Republic of the Congo",
+        "Russian Federation",
+        "Nigeria",
+        "Colombia",
+        "India",
+        "South Africa"
       ],
       "countries": [
-        "China",
-        "Iran (Islamic Republic of)",
-        "Democratic Republic of the Congo",
-        "European Union (KP)",
-        "European Union (Convention)",
+        "Bangladesh",
         "Australia",
         "Canada",
         "Venezuela (Bolivarian Republic of)",
-        "Russian Federation",
-        "Kazakhstan",
-        "India",
-        "Nigeria",
-        "South Africa",
-        "United States of America",
-        "Colombia",
         "Brazil",
-        "Indonesia",
-        "Pakistan",
         "Mongolia",
+        "Iran (Islamic Republic of)",
+        "Argentina",
+        "Kazakhstan",
+        "United States of America",
+        "China",
+        "Thailand",
+        "Indonesia",
+        "European Union (Convention)",
+        "European Union (KP)",
+        "Pakistan",
         "Mexico",
         "Sudan",
-        "Thailand",
-        "Bangladesh",
-        "Argentina"
+        "Democratic Republic of the Congo",
+        "Russian Federation",
+        "Nigeria",
+        "Colombia",
+        "India",
+        "South Africa"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/GGI_CO2/GGI_CO2.jpg"
@@ -3229,7 +4137,86 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Greenhouse_gas_reconsiliation_CO2": {
+          "items": 0,
+          "locations": {
+            "ARG": {
+              "items": 0
+            },
+            "AUS": {
+              "items": 0
+            },
+            "BGD": {
+              "items": 0
+            },
+            "BRA": {
+              "items": 0
+            },
+            "CAN": {
+              "items": 0
+            },
+            "CHN": {
+              "items": 0
+            },
+            "COD": {
+              "items": 0
+            },
+            "COL": {
+              "items": 0
+            },
+            "EUA": {
+              "items": 0
+            },
+            "EUC": {
+              "items": 0
+            },
+            "IDN": {
+              "items": 0
+            },
+            "IND": {
+              "items": 0
+            },
+            "IRN": {
+              "items": 0
+            },
+            "KAZ": {
+              "items": 0
+            },
+            "MEX": {
+              "items": 0
+            },
+            "MNG": {
+              "items": 0
+            },
+            "NGA": {
+              "items": 0
+            },
+            "PAK": {
+              "items": 0
+            },
+            "RUS": {
+              "items": 0
+            },
+            "SDN": {
+              "items": 0
+            },
+            "THA": {
+              "items": 0
+            },
+            "USA": {
+              "items": 0
+            },
+            "VEN": {
+              "items": 0
+            },
+            "ZAF": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -3250,56 +4237,56 @@
         "Other"
       ],
       "cities": [
-        "China",
-        "Iran (Islamic Republic of)",
-        "Democratic Republic of the Congo",
-        "European Union (KP)",
-        "European Union (Convention)",
+        "Bangladesh",
         "Australia",
         "Canada",
         "Venezuela (Bolivarian Republic of)",
-        "Russian Federation",
-        "Kazakhstan",
-        "India",
-        "Nigeria",
-        "South Africa",
-        "United States of America",
-        "Colombia",
         "Brazil",
-        "Indonesia",
-        "Pakistan",
         "Mongolia",
+        "Iran (Islamic Republic of)",
+        "Argentina",
+        "Kazakhstan",
+        "United States of America",
+        "China",
+        "Thailand",
+        "Indonesia",
+        "European Union (Convention)",
+        "European Union (KP)",
+        "Pakistan",
         "Mexico",
         "Sudan",
-        "Thailand",
-        "Bangladesh",
-        "Argentina"
+        "Democratic Republic of the Congo",
+        "Russian Federation",
+        "Nigeria",
+        "Colombia",
+        "India",
+        "South Africa"
       ],
       "countries": [
-        "China",
-        "Iran (Islamic Republic of)",
-        "Democratic Republic of the Congo",
-        "European Union (KP)",
-        "European Union (Convention)",
+        "Bangladesh",
         "Australia",
         "Canada",
         "Venezuela (Bolivarian Republic of)",
-        "Russian Federation",
-        "Kazakhstan",
-        "India",
-        "Nigeria",
-        "South Africa",
-        "United States of America",
-        "Colombia",
         "Brazil",
-        "Indonesia",
-        "Pakistan",
         "Mongolia",
+        "Iran (Islamic Republic of)",
+        "Argentina",
+        "Kazakhstan",
+        "United States of America",
+        "China",
+        "Thailand",
+        "Indonesia",
+        "European Union (Convention)",
+        "European Union (KP)",
+        "Pakistan",
         "Mexico",
         "Sudan",
-        "Thailand",
-        "Bangladesh",
-        "Argentina"
+        "Democratic Republic of the Congo",
+        "Russian Federation",
+        "Nigeria",
+        "Colombia",
+        "India",
+        "South Africa"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/GGI_N2O/GGI_N2O.jpg"
@@ -3311,7 +4298,86 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Greenhouse_gas_reconsiliation_N2O": {
+          "items": 0,
+          "locations": {
+            "ARG": {
+              "items": 0
+            },
+            "AUS": {
+              "items": 0
+            },
+            "BGD": {
+              "items": 0
+            },
+            "BRA": {
+              "items": 0
+            },
+            "CAN": {
+              "items": 0
+            },
+            "CHN": {
+              "items": 0
+            },
+            "COD": {
+              "items": 0
+            },
+            "COL": {
+              "items": 0
+            },
+            "EUA": {
+              "items": 0
+            },
+            "EUC": {
+              "items": 0
+            },
+            "IDN": {
+              "items": 0
+            },
+            "IND": {
+              "items": 0
+            },
+            "IRN": {
+              "items": 0
+            },
+            "KAZ": {
+              "items": 0
+            },
+            "MEX": {
+              "items": 0
+            },
+            "MNG": {
+              "items": 0
+            },
+            "NGA": {
+              "items": 0
+            },
+            "PAK": {
+              "items": 0
+            },
+            "RUS": {
+              "items": 0
+            },
+            "SDN": {
+              "items": 0
+            },
+            "THA": {
+              "items": 0
+            },
+            "USA": {
+              "items": 0
+            },
+            "VEN": {
+              "items": 0
+            },
+            "ZAF": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -3332,56 +4398,56 @@
         "Other"
       ],
       "cities": [
-        "China",
-        "Iran (Islamic Republic of)",
-        "Democratic Republic of the Congo",
-        "European Union (KP)",
-        "European Union (Convention)",
+        "Bangladesh",
         "Australia",
         "Canada",
         "Venezuela (Bolivarian Republic of)",
-        "Russian Federation",
-        "Kazakhstan",
-        "India",
-        "Nigeria",
-        "South Africa",
-        "United States of America",
-        "Colombia",
         "Brazil",
-        "Indonesia",
-        "Pakistan",
         "Mongolia",
+        "Iran (Islamic Republic of)",
+        "Argentina",
+        "Kazakhstan",
+        "United States of America",
+        "China",
+        "Thailand",
+        "Indonesia",
+        "European Union (Convention)",
+        "European Union (KP)",
+        "Pakistan",
         "Mexico",
         "Sudan",
-        "Thailand",
-        "Bangladesh",
-        "Argentina"
+        "Democratic Republic of the Congo",
+        "Russian Federation",
+        "Nigeria",
+        "Colombia",
+        "India",
+        "South Africa"
       ],
       "countries": [
-        "China",
-        "Iran (Islamic Republic of)",
-        "Democratic Republic of the Congo",
-        "European Union (KP)",
-        "European Union (Convention)",
+        "Bangladesh",
         "Australia",
         "Canada",
         "Venezuela (Bolivarian Republic of)",
-        "Russian Federation",
-        "Kazakhstan",
-        "India",
-        "Nigeria",
-        "South Africa",
-        "United States of America",
-        "Colombia",
         "Brazil",
-        "Indonesia",
-        "Pakistan",
         "Mongolia",
+        "Iran (Islamic Republic of)",
+        "Argentina",
+        "Kazakhstan",
+        "United States of America",
+        "China",
+        "Thailand",
+        "Indonesia",
+        "European Union (Convention)",
+        "European Union (KP)",
+        "Pakistan",
         "Mexico",
         "Sudan",
-        "Thailand",
-        "Bangladesh",
-        "Argentina"
+        "Democratic Republic of the Congo",
+        "Russian Federation",
+        "Nigeria",
+        "Colombia",
+        "India",
+        "South Africa"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/GGI_CH4/GGI_CH4.jpg"
@@ -3393,7 +4459,86 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Greenhouse_gas_reconsiliation_CH4": {
+          "items": 0,
+          "locations": {
+            "ARG": {
+              "items": 0
+            },
+            "AUS": {
+              "items": 0
+            },
+            "BGD": {
+              "items": 0
+            },
+            "BRA": {
+              "items": 0
+            },
+            "CAN": {
+              "items": 0
+            },
+            "CHN": {
+              "items": 0
+            },
+            "COD": {
+              "items": 0
+            },
+            "COL": {
+              "items": 0
+            },
+            "EUA": {
+              "items": 0
+            },
+            "EUC": {
+              "items": 0
+            },
+            "IDN": {
+              "items": 0
+            },
+            "IND": {
+              "items": 0
+            },
+            "IRN": {
+              "items": 0
+            },
+            "KAZ": {
+              "items": 0
+            },
+            "MEX": {
+              "items": 0
+            },
+            "MNG": {
+              "items": 0
+            },
+            "NGA": {
+              "items": 0
+            },
+            "PAK": {
+              "items": 0
+            },
+            "RUS": {
+              "items": 0
+            },
+            "SDN": {
+              "items": 0
+            },
+            "THA": {
+              "items": 0
+            },
+            "USA": {
+              "items": 0
+            },
+            "VEN": {
+              "items": 0
+            },
+            "ZAF": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -3427,7 +4572,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "ESDC_gross_primary_productivity": {
+          "items": 228
+        }
+      }
     },
     {
       "rel": "child",
@@ -3460,7 +4610,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "ESDC_kndvi": {
+          "items": 367
+        }
+      }
     },
     {
       "rel": "child",
@@ -3495,7 +4650,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "ESDC_net_ecosystem_exchange": {
+          "items": 228
+        }
+      }
     },
     {
       "rel": "child",
@@ -3516,131 +4676,131 @@
         "/"
       ],
       "countries": [
-        "Puerto Rico",
-        "Oman",
+        "Kyrgyzstan",
+        "Bolivia",
+        "Norway",
+        "Bangladesh",
+        "Australia",
+        "Turkey",
+        "Belarus",
+        "Nicaragua",
+        "Argentina",
+        "Korea South",
+        "United States",
         "Kenya",
-        "Italy",
-        "Botswana",
-        "Honduras",
-        "Ireland",
-        "Spain",
+        "Taiwan",
+        "Trinidad and Tobago",
+        "Malta",
+        "Thailand",
+        "Ukraine",
+        "Belize",
+        "Guatemala",
+        "Niger",
+        "Bosnia and Herzegovina",
+        "Angola",
+        "Austria",
+        "Mali",
+        "Germany",
+        "Costa Rica",
+        "Finland",
+        "Gabon",
+        "Moldova",
+        "Egypt",
+        "Benin",
+        "France",
+        "Guinea-Bissau",
+        "Mongolia",
+        "Yemen",
+        "Kazakhstan",
         "Afghanistan",
+        "Laos",
+        "Lithuania",
+        "Bahamas",
+        "United Kingdom",
+        "Mexico",
+        "Togo",
+        "Uruguay",
+        "Switzerland",
+        "Kuwait",
+        "Panama",
+        "Hungary",
+        "Bulgaria",
+        "Italy",
+        "Greece",
+        "Singapore",
+        "Haiti",
+        "Ivory Coast",
+        "Croatia",
+        "Ecuador",
+        "Myanmar",
+        "Israel",
+        "Burkina Faso",
+        "Denmark",
         "Chile",
         "Cambodia",
-        "Croatia",
-        "Turkey",
-        "Bosnia and Herzegovina",
-        "Hungary",
-        "Niger",
-        "Nigeria",
-        "Togo",
-        "Kyrgyzstan",
-        "Slovakia",
-        "Belgium",
-        "Singapore",
-        "Colombia",
-        "Brazil",
-        "Moldova",
-        "Macedonia",
         "Japan",
-        "Bulgaria",
-        "Nepal",
-        "Libya",
-        "Argentina",
-        "United States",
-        "Greece",
-        "Uganda",
-        "Estonia",
-        "Guinea-Bissau",
-        "New Zealand",
-        "Ecuador",
-        "Sri Lanka",
-        "Morocco",
-        "Sweden",
-        "Lebanon",
-        "Romania",
-        "Egypt",
-        "Peru",
-        "Malaysia",
-        "Germany",
-        "Bolivia",
-        "Taiwan",
-        "Slovenia",
-        "Senegal",
-        "Guatemala",
-        "Ivory Coast",
-        "Panama",
-        "Haiti",
-        "Burkina Faso",
-        "Thailand",
-        "Korea South",
-        "Cameroon",
-        "Saudi Arabia",
-        "France",
-        "Czech Republic",
-        "Latvia",
-        "Belarus",
-        "Portugal",
         "United Arab Emirates",
-        "Lithuania",
-        "Ukraine",
-        "Trinidad and Tobago",
-        "Nicaragua",
-        "Benin",
-        "Australia",
-        "Canada",
-        "Zambia",
-        "Georgia",
-        "Austria",
-        "Malta",
-        "Angola",
-        "Kazakhstan",
-        "Poland",
-        "India",
-        "Israel",
-        "South Africa",
-        "Netherlands",
+        "Romania",
+        "El Salvador",
         "Dominican Republic",
-        "Costa Rica",
-        "Laos",
-        "Tanzania",
-        "Bahamas",
-        "Pakistan",
-        "Yemen",
-        "Qatar",
-        "Denmark",
-        "Zimbabwe",
-        "Uruguay",
-        "Myanmar",
-        "Bangladesh",
-        "United Kingdom",
-        "Kuwait",
-        "Venezuela",
-        "Fiji",
-        "Philippines",
-        "Mozambique",
+        "Malaysia",
+        "Libya",
         "Russia",
         "Ghana",
-        "Jordan",
-        "Jamaica",
-        "Belize",
-        "Papua New Guinea",
-        "Mali",
-        "Luxembourg",
-        "Switzerland",
-        "Serbia",
-        "El Salvador",
-        "Indonesia",
-        "Tajikistan",
-        "Paraguay",
+        "Tanzania",
+        "Estonia",
+        "Saudi Arabia",
+        "Netherlands",
+        "Belgium",
         "Iraq",
-        "Mongolia",
-        "Finland",
-        "Rwanda",
-        "Mexico",
-        "Gabon",
+        "New Zealand",
+        "Poland",
+        "Macedonia",
+        "Paraguay",
+        "Indonesia",
+        "Senegal",
+        "Ireland",
+        "Qatar",
+        "Uganda",
+        "Nigeria",
+        "Colombia",
+        "Philippines",
+        "Fiji",
+        "South Africa",
+        "Botswana",
+        "Venezuela",
+        "Luxembourg",
+        "Slovenia",
+        "Georgia",
+        "Czech Republic",
+        "Zimbabwe",
+        "Jordan",
+        "Morocco",
+        "Canada",
+        "Brazil",
+        "Slovakia",
+        "Puerto Rico",
+        "Cameroon",
         "Vietnam",
-        "Norway"
+        "Tajikistan",
+        "Jamaica",
+        "Nepal",
+        "Sri Lanka",
+        "Pakistan",
+        "Oman",
+        "Zambia",
+        "Latvia",
+        "Mozambique",
+        "Spain",
+        "Rwanda",
+        "Sweden",
+        "Peru",
+        "India",
+        "Portugal",
+        "Papua New Guinea",
+        "Honduras",
+        "Lebanon",
+        "Serbia"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/GG_people_mobility_reports/GG_people_mobility_reports.jpg"
@@ -3654,7 +4814,389 @@
       ],
       "insituSources": [
         "Mobile"
-      ]
+      ],
+      "stats": {
+        "GG_Google_Mobility_Data_trilateral": {
+          "items": 0,
+          "locations": {
+            "AE": {
+              "items": 0
+            },
+            "AF": {
+              "items": 0
+            },
+            "AO": {
+              "items": 0
+            },
+            "AR": {
+              "items": 0
+            },
+            "AT": {
+              "items": 0
+            },
+            "AU": {
+              "items": 0
+            },
+            "BA": {
+              "items": 0
+            },
+            "BD": {
+              "items": 0
+            },
+            "BE": {
+              "items": 0
+            },
+            "BF": {
+              "items": 0
+            },
+            "BG": {
+              "items": 0
+            },
+            "BJ": {
+              "items": 0
+            },
+            "BO": {
+              "items": 0
+            },
+            "BR": {
+              "items": 0
+            },
+            "BS": {
+              "items": 0
+            },
+            "BW": {
+              "items": 0
+            },
+            "BY": {
+              "items": 0
+            },
+            "BZ": {
+              "items": 0
+            },
+            "CA": {
+              "items": 0
+            },
+            "CH": {
+              "items": 0
+            },
+            "CI": {
+              "items": 0
+            },
+            "CL": {
+              "items": 0
+            },
+            "CM": {
+              "items": 0
+            },
+            "CO": {
+              "items": 0
+            },
+            "CR": {
+              "items": 0
+            },
+            "CZ": {
+              "items": 0
+            },
+            "DE": {
+              "items": 0
+            },
+            "DK": {
+              "items": 0
+            },
+            "DO": {
+              "items": 0
+            },
+            "EC": {
+              "items": 0
+            },
+            "EE": {
+              "items": 0
+            },
+            "EG": {
+              "items": 0
+            },
+            "ES": {
+              "items": 0
+            },
+            "FI": {
+              "items": 0
+            },
+            "FJ": {
+              "items": 0
+            },
+            "FR": {
+              "items": 0
+            },
+            "GA": {
+              "items": 0
+            },
+            "GB": {
+              "items": 0
+            },
+            "GE": {
+              "items": 0
+            },
+            "GH": {
+              "items": 0
+            },
+            "GR": {
+              "items": 0
+            },
+            "GT": {
+              "items": 0
+            },
+            "GW": {
+              "items": 0
+            },
+            "HN": {
+              "items": 0
+            },
+            "HR": {
+              "items": 0
+            },
+            "HT": {
+              "items": 0
+            },
+            "HU": {
+              "items": 0
+            },
+            "ID": {
+              "items": 0
+            },
+            "IE": {
+              "items": 0
+            },
+            "IL": {
+              "items": 0
+            },
+            "IN": {
+              "items": 0
+            },
+            "IQ": {
+              "items": 0
+            },
+            "IT": {
+              "items": 0
+            },
+            "JM": {
+              "items": 0
+            },
+            "JO": {
+              "items": 0
+            },
+            "JP": {
+              "items": 0
+            },
+            "KE": {
+              "items": 0
+            },
+            "KG": {
+              "items": 0
+            },
+            "KH": {
+              "items": 0
+            },
+            "KR": {
+              "items": 0
+            },
+            "KW": {
+              "items": 0
+            },
+            "KZ": {
+              "items": 0
+            },
+            "LA": {
+              "items": 0
+            },
+            "LB": {
+              "items": 0
+            },
+            "LK": {
+              "items": 0
+            },
+            "LT": {
+              "items": 0
+            },
+            "LU": {
+              "items": 0
+            },
+            "LV": {
+              "items": 0
+            },
+            "LY": {
+              "items": 0
+            },
+            "MA": {
+              "items": 0
+            },
+            "MD": {
+              "items": 0
+            },
+            "MK": {
+              "items": 0
+            },
+            "ML": {
+              "items": 0
+            },
+            "MM": {
+              "items": 0
+            },
+            "MN": {
+              "items": 0
+            },
+            "MT": {
+              "items": 0
+            },
+            "MX": {
+              "items": 0
+            },
+            "MY": {
+              "items": 0
+            },
+            "MZ": {
+              "items": 0
+            },
+            "NE": {
+              "items": 0
+            },
+            "NG": {
+              "items": 0
+            },
+            "NI": {
+              "items": 0
+            },
+            "NL": {
+              "items": 0
+            },
+            "NO": {
+              "items": 0
+            },
+            "NP": {
+              "items": 0
+            },
+            "NZ": {
+              "items": 0
+            },
+            "OM": {
+              "items": 0
+            },
+            "PA": {
+              "items": 0
+            },
+            "PE": {
+              "items": 0
+            },
+            "PG": {
+              "items": 0
+            },
+            "PH": {
+              "items": 0
+            },
+            "PK": {
+              "items": 0
+            },
+            "PL": {
+              "items": 0
+            },
+            "PR": {
+              "items": 0
+            },
+            "PT": {
+              "items": 0
+            },
+            "PY": {
+              "items": 0
+            },
+            "QA": {
+              "items": 0
+            },
+            "RO": {
+              "items": 0
+            },
+            "RS": {
+              "items": 0
+            },
+            "RU": {
+              "items": 0
+            },
+            "RW": {
+              "items": 0
+            },
+            "SA": {
+              "items": 0
+            },
+            "SE": {
+              "items": 0
+            },
+            "SG": {
+              "items": 0
+            },
+            "SI": {
+              "items": 0
+            },
+            "SK": {
+              "items": 0
+            },
+            "SN": {
+              "items": 0
+            },
+            "SV": {
+              "items": 0
+            },
+            "TG": {
+              "items": 0
+            },
+            "TH": {
+              "items": 0
+            },
+            "TJ": {
+              "items": 0
+            },
+            "TR": {
+              "items": 0
+            },
+            "TT": {
+              "items": 0
+            },
+            "TW": {
+              "items": 0
+            },
+            "TZ": {
+              "items": 0
+            },
+            "UA": {
+              "items": 0
+            },
+            "UG": {
+              "items": 0
+            },
+            "US": {
+              "items": 0
+            },
+            "UY": {
+              "items": 0
+            },
+            "VE": {
+              "items": 0
+            },
+            "VN": {
+              "items": 0
+            },
+            "YE": {
+              "items": 0
+            },
+            "ZA": {
+              "items": 0
+            },
+            "ZM": {
+              "items": 0
+            },
+            "ZW": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -3682,25 +5224,25 @@
         "PS2"
       ],
       "cities": [
-        "Hamburg",
-        "San Francisco",
-        "Dunkirk",
+        "Los Angeles",
         "Suez ",
         "Genoa",
-        "Los Angeles",
-        "New York",
-        "Ghent",
+        "Hamburg",
+        "San Francisco",
         "Gdynia",
-        "Suez"
+        "Ghent",
+        "Suez",
+        "New York",
+        "Dunkirk"
       ],
       "countries": [
-        "EG",
-        "US",
-        "BE",
-        "DE",
         "IT",
+        "FR",
         "PL",
-        "FR"
+        "BE",
+        "EG",
+        "DE",
+        "US"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E13c_shipping_activity/E13c_shipping_activity.jpg"
@@ -3716,7 +5258,44 @@
       "agency": [
         "ESA",
         "NASA"
-      ]
+      ],
+      "stats": {
+        "E13c_shipping_activity": {
+          "items": 1004,
+          "locations": {
+            "BE3": {
+              "items": 74
+            },
+            "DE1": {
+              "items": 123
+            },
+            "EG01": {
+              "items": 60
+            },
+            "EG1": {
+              "items": 171
+            },
+            "FR3": {
+              "items": 153
+            },
+            "IT3": {
+              "items": 133
+            },
+            "PL1": {
+              "items": 169
+            },
+            "US01": {
+              "items": 29
+            },
+            "US02": {
+              "items": 54
+            },
+            "US03": {
+              "items": 38
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -3750,31 +5329,31 @@
         "PSB.SD"
       ],
       "cities": [
-        "Ontario",
-        "San Francisco",
-        "Buchannan",
-        "Marin",
-        "Paris",
-        "Oakland",
-        "Beijing",
+        "San Jose",
+        "Los Angeles",
+        "Narita",
         "Napa",
+        "Marin",
+        "Beijing",
         "Hayward",
         "Beijing Daxing",
-        "Los Angeles",
-        "New York",
-        "San Jose",
+        "Paris",
+        "Buchannan",
+        "Ontario",
         "Newark",
+        "San Francisco",
         "Heathrow",
-        "Narita",
-        "Rome"
+        "New York",
+        "Rome",
+        "Oakland"
       ],
       "countries": [
-        "GB",
-        "JP",
-        "US",
         "IT",
+        "JP",
         "FR",
-        "CN"
+        "CN",
+        "GB",
+        "US"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/E13b_parked_airplanes/E13b_parked_airplanes.jpg"
@@ -3791,7 +5370,65 @@
         "ESA",
         "NASA",
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "E13b_parked_airplanes": {
+          "items": 781,
+          "locations": {
+            "CN011": {
+              "items": 5
+            },
+            "CN012": {
+              "items": 8
+            },
+            "FR8": {
+              "items": 235
+            },
+            "IT9": {
+              "items": 211
+            },
+            "JP012": {
+              "items": 14
+            },
+            "UK4": {
+              "items": 177
+            },
+            "US021": {
+              "items": 16
+            },
+            "US022": {
+              "items": 16
+            },
+            "US031": {
+              "items": 17
+            },
+            "US032": {
+              "items": 15
+            },
+            "US033": {
+              "items": 14
+            },
+            "US034": {
+              "items": 5
+            },
+            "US035": {
+              "items": 11
+            },
+            "US036": {
+              "items": 3
+            },
+            "US037": {
+              "items": 1
+            },
+            "US041": {
+              "items": 16
+            },
+            "US042": {
+              "items": 17
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -3811,165 +5448,165 @@
         "/"
       ],
       "countries": [
-        "Puerto Rico",
-        "Oman",
-        "Kenya",
-        "Italy",
-        "Botswana",
-        "Honduras",
-        "Ireland",
-        "Spain",
-        "Guinea",
-        "Afghanistan",
-        "Chile",
-        "Central African Republic",
-        "Cambodia",
-        "Croatia",
-        "Liberia",
-        "Vanuatu",
-        "Turkey",
-        "Bosnia and Herzegovina",
-        "Hungary",
-        "Niger",
-        "Nigeria",
-        "Cuba",
-        "Togo",
         "Kyrgyzstan",
-        "Slovakia",
-        "Belgium",
-        "Iceland",
-        "Singapore",
-        "Colombia",
-        "Brazil",
-        "Moldova",
-        "Montenegro",
-        "Japan",
-        "Bulgaria",
-        "Nepal",
-        "Equatorial Guinea",
-        "Libya",
-        "Argentina",
-        "Greece",
-        "Burundi",
-        "Uganda",
-        "Czechia",
-        "Estonia",
-        "New Zealand",
-        "Kosovo",
-        "Ecuador",
-        "Sri Lanka",
-        "Namibia",
-        "Morocco",
-        "Sweden",
-        "Lebanon",
-        "Romania",
-        "Tunisia",
-        "Egypt",
-        "Bhutan",
-        "Uzbekistan",
-        "Peru",
-        "Malaysia",
-        "Germany",
-        "Bolivia",
-        "Syria",
-        "Slovenia",
-        "Sierra Leone",
-        "Senegal",
-        "Guatemala",
-        "Eritrea",
-        "Panama",
         "South Sudan",
-        "Haiti",
-        "Burkina Faso",
-        "Somalia",
-        "Thailand",
-        "Chad",
-        "Ethiopia",
-        "Cameroon",
-        "Saudi Arabia",
-        "France",
-        "Armenia",
-        "Latvia",
-        "Belarus",
-        "Portugal",
-        "United Arab Emirates",
-        "Lithuania",
-        "Madagascar",
-        "Solomon Islands",
-        "Ukraine",
-        "North Macedonia",
-        "Trinidad and Tobago",
-        "Brunei",
-        "Nicaragua",
-        "Benin",
-        "Monaco",
-        "Australia",
-        "Canada",
-        "Zambia",
-        "Georgia",
-        "Malawi",
-        "Lesotho",
-        "Austria",
-        "Malta",
-        "Angola",
-        "Kazakhstan",
-        "Poland",
-        "India",
-        "Israel",
-        "South Africa",
-        "Netherlands",
-        "Dominican Republic",
-        "Costa Rica",
-        "Laos",
-        "Pakistan",
-        "Yemen",
-        "Albania",
-        "Guyana",
-        "Qatar",
-        "Azerbaijan",
-        "Denmark",
-        "Zimbabwe",
-        "Uruguay",
-        "Bangladesh",
-        "Antarctica",
-        "United Kingdom",
-        "China",
-        "Kuwait",
         "Algeria",
-        "Venezuela",
-        "Fiji",
-        "Mauritania",
-        "Philippines",
-        "Mozambique",
+        "Bolivia",
+        "Iran",
+        "Norway",
+        "Bangladesh",
+        "Australia",
+        "Madagascar",
+        "Tunisia",
+        "Turkey",
+        "Belarus",
+        "Nicaragua",
+        "Argentina",
+        "Chad",
+        "Kenya",
+        "Trinidad and Tobago",
+        "Malta",
+        "Thailand",
+        "Ukraine",
+        "Belize",
+        "Guatemala",
+        "North Macedonia",
+        "Niger",
+        "Bosnia and Herzegovina",
+        "Central African Republic",
+        "Ethiopia",
+        "Angola",
+        "Austria",
+        "Mali",
+        "Germany",
+        "Costa Rica",
+        "Finland",
+        "Guinea",
+        "Gabon",
+        "Uzbekistan",
+        "Cuba",
+        "Moldova",
+        "Egypt",
+        "Liberia",
+        "Benin",
+        "Azerbaijan",
+        "France",
+        "Somalia",
+        "Gambia",
+        "Mongolia",
+        "Brunei",
+        "Yemen",
+        "Kazakhstan",
+        "Djibouti",
+        "Afghanistan",
+        "Laos",
+        "United States of America",
+        "China",
+        "Lithuania",
+        "Togo",
+        "United Kingdom",
+        "Mexico",
+        "Uruguay",
+        "Switzerland",
+        "Kuwait",
+        "Panama",
+        "Hungary",
+        "Bulgaria",
+        "Italy",
+        "Greece",
+        "Singapore",
+        "Haiti",
+        "Vanuatu",
+        "Cyprus",
+        "Croatia",
+        "Ecuador",
+        "Solomon Islands",
+        "Israel",
+        "Burkina Faso",
+        "Denmark",
+        "Chile",
+        "Iceland",
+        "Cambodia",
+        "Japan",
+        "United Arab Emirates",
+        "Romania",
+        "El Salvador",
+        "Dominican Republic",
+        "Malaysia",
+        "Libya",
         "Russia",
         "Ghana",
-        "Jordan",
-        "Jamaica",
+        "Sierra Leone",
         "Suriname",
-        "Belize",
-        "Gambia",
-        "Iran",
-        "Papua New Guinea",
-        "Mali",
-        "United States of America",
-        "Cyprus",
-        "Luxembourg",
-        "Switzerland",
-        "Serbia",
-        "El Salvador",
-        "Indonesia",
-        "Tajikistan",
-        "Paraguay",
+        "Estonia",
+        "Czechia",
+        "Burundi",
+        "Netherlands",
+        "Belgium",
         "Iraq",
-        "Mongolia",
-        "Finland",
-        "Rwanda",
-        "Djibouti",
-        "Mexico",
-        "Gabon",
-        "Sudan",
+        "New Zealand",
+        "Saudi Arabia",
+        "Poland",
+        "Paraguay",
+        "Indonesia",
+        "Senegal",
+        "Lesotho",
+        "Syria",
+        "Ireland",
+        "Albania",
+        "Qatar",
+        "Uganda",
+        "Namibia",
+        "Colombia",
+        "Nigeria",
+        "Bhutan",
+        "Philippines",
+        "Fiji",
+        "South Africa",
+        "Botswana",
+        "Venezuela",
+        "Kosovo",
+        "Luxembourg",
+        "Slovenia",
+        "Georgia",
+        "Zimbabwe",
+        "Jordan",
+        "Morocco",
+        "Canada",
+        "Brazil",
+        "Montenegro",
+        "Armenia",
+        "Slovakia",
+        "Eritrea",
+        "Mauritania",
+        "Puerto Rico",
+        "Equatorial Guinea",
+        "Antarctica",
+        "Malawi",
+        "Cameroon",
+        "Monaco",
+        "Tajikistan",
         "Vietnam",
-        "Norway"
+        "Jamaica",
+        "Nepal",
+        "Sri Lanka",
+        "Pakistan",
+        "Sudan",
+        "Oman",
+        "Zambia",
+        "Latvia",
+        "Mozambique",
+        "Spain",
+        "Rwanda",
+        "Sweden",
+        "Peru",
+        "India",
+        "Portugal",
+        "Papua New Guinea",
+        "Honduras",
+        "Lebanon",
+        "Guyana",
+        "Serbia"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/CV_Covid_19_cases/CV_Covid_19_cases_photo.jpg"
@@ -3984,7 +5621,503 @@
       ],
       "insituSources": [
         "Other"
-      ]
+      ],
+      "stats": {
+        "CV_Covid_19_cases_trilateral": {
+          "items": 0,
+          "locations": {
+            "AE": {
+              "items": 0
+            },
+            "AF": {
+              "items": 0
+            },
+            "AL": {
+              "items": 0
+            },
+            "AM": {
+              "items": 0
+            },
+            "AO": {
+              "items": 0
+            },
+            "AQ": {
+              "items": 0
+            },
+            "AR": {
+              "items": 0
+            },
+            "AS": {
+              "items": 0
+            },
+            "AT": {
+              "items": 0
+            },
+            "AU": {
+              "items": 0
+            },
+            "AZ": {
+              "items": 0
+            },
+            "BA": {
+              "items": 0
+            },
+            "BD": {
+              "items": 0
+            },
+            "BE": {
+              "items": 0
+            },
+            "BF": {
+              "items": 0
+            },
+            "BG": {
+              "items": 0
+            },
+            "BI": {
+              "items": 0
+            },
+            "BJ": {
+              "items": 0
+            },
+            "BN": {
+              "items": 0
+            },
+            "BO": {
+              "items": 0
+            },
+            "BR": {
+              "items": 0
+            },
+            "BT": {
+              "items": 0
+            },
+            "BW": {
+              "items": 0
+            },
+            "BY": {
+              "items": 0
+            },
+            "BZ": {
+              "items": 0
+            },
+            "CA": {
+              "items": 0
+            },
+            "CF": {
+              "items": 0
+            },
+            "CH": {
+              "items": 0
+            },
+            "CL": {
+              "items": 0
+            },
+            "CM": {
+              "items": 0
+            },
+            "CN": {
+              "items": 0
+            },
+            "CO": {
+              "items": 0
+            },
+            "CR": {
+              "items": 0
+            },
+            "CU": {
+              "items": 0
+            },
+            "CY": {
+              "items": 0
+            },
+            "CZ": {
+              "items": 0
+            },
+            "DE": {
+              "items": 0
+            },
+            "DJ": {
+              "items": 0
+            },
+            "DK": {
+              "items": 0
+            },
+            "DO": {
+              "items": 0
+            },
+            "DZ": {
+              "items": 0
+            },
+            "EC": {
+              "items": 0
+            },
+            "EE": {
+              "items": 0
+            },
+            "EG": {
+              "items": 0
+            },
+            "ER": {
+              "items": 0
+            },
+            "ES": {
+              "items": 0
+            },
+            "ET": {
+              "items": 0
+            },
+            "FI": {
+              "items": 0
+            },
+            "FJ": {
+              "items": 0
+            },
+            "FR": {
+              "items": 0
+            },
+            "GA": {
+              "items": 0
+            },
+            "GB": {
+              "items": 0
+            },
+            "GE": {
+              "items": 0
+            },
+            "GH": {
+              "items": 0
+            },
+            "GM": {
+              "items": 0
+            },
+            "GN": {
+              "items": 0
+            },
+            "GQ": {
+              "items": 0
+            },
+            "GR": {
+              "items": 0
+            },
+            "GT": {
+              "items": 0
+            },
+            "GU": {
+              "items": 0
+            },
+            "GY": {
+              "items": 0
+            },
+            "HN": {
+              "items": 0
+            },
+            "HR": {
+              "items": 0
+            },
+            "HT": {
+              "items": 0
+            },
+            "HU": {
+              "items": 0
+            },
+            "ID": {
+              "items": 0
+            },
+            "IE": {
+              "items": 0
+            },
+            "IL": {
+              "items": 0
+            },
+            "IN": {
+              "items": 0
+            },
+            "IQ": {
+              "items": 0
+            },
+            "IR": {
+              "items": 0
+            },
+            "IS": {
+              "items": 0
+            },
+            "IT": {
+              "items": 0
+            },
+            "JM": {
+              "items": 0
+            },
+            "JO": {
+              "items": 0
+            },
+            "JP": {
+              "items": 0
+            },
+            "KE": {
+              "items": 0
+            },
+            "KG": {
+              "items": 0
+            },
+            "KH": {
+              "items": 0
+            },
+            "KW": {
+              "items": 0
+            },
+            "KZ": {
+              "items": 0
+            },
+            "LA": {
+              "items": 0
+            },
+            "LB": {
+              "items": 0
+            },
+            "LK": {
+              "items": 0
+            },
+            "LR": {
+              "items": 0
+            },
+            "LS": {
+              "items": 0
+            },
+            "LT": {
+              "items": 0
+            },
+            "LU": {
+              "items": 0
+            },
+            "LV": {
+              "items": 0
+            },
+            "LY": {
+              "items": 0
+            },
+            "MA": {
+              "items": 0
+            },
+            "MC": {
+              "items": 0
+            },
+            "MD": {
+              "items": 0
+            },
+            "ME": {
+              "items": 0
+            },
+            "MG": {
+              "items": 0
+            },
+            "MK": {
+              "items": 0
+            },
+            "ML": {
+              "items": 0
+            },
+            "MN": {
+              "items": 0
+            },
+            "MP": {
+              "items": 0
+            },
+            "MR": {
+              "items": 0
+            },
+            "MT": {
+              "items": 0
+            },
+            "MW": {
+              "items": 0
+            },
+            "MX": {
+              "items": 0
+            },
+            "MY": {
+              "items": 0
+            },
+            "MZ": {
+              "items": 0
+            },
+            "NA": {
+              "items": 0
+            },
+            "NE": {
+              "items": 0
+            },
+            "NG": {
+              "items": 0
+            },
+            "NI": {
+              "items": 0
+            },
+            "NL": {
+              "items": 0
+            },
+            "NO": {
+              "items": 0
+            },
+            "NP": {
+              "items": 0
+            },
+            "NZ": {
+              "items": 0
+            },
+            "OM": {
+              "items": 0
+            },
+            "PA": {
+              "items": 0
+            },
+            "PE": {
+              "items": 0
+            },
+            "PG": {
+              "items": 0
+            },
+            "PH": {
+              "items": 0
+            },
+            "PK": {
+              "items": 0
+            },
+            "PL": {
+              "items": 0
+            },
+            "PR": {
+              "items": 0
+            },
+            "PT": {
+              "items": 0
+            },
+            "PY": {
+              "items": 0
+            },
+            "QA": {
+              "items": 0
+            },
+            "RO": {
+              "items": 0
+            },
+            "RS": {
+              "items": 0
+            },
+            "RU": {
+              "items": 0
+            },
+            "RW": {
+              "items": 0
+            },
+            "SA": {
+              "items": 0
+            },
+            "SB": {
+              "items": 0
+            },
+            "SD": {
+              "items": 0
+            },
+            "SE": {
+              "items": 0
+            },
+            "SG": {
+              "items": 0
+            },
+            "SI": {
+              "items": 0
+            },
+            "SK": {
+              "items": 0
+            },
+            "SL": {
+              "items": 0
+            },
+            "SN": {
+              "items": 0
+            },
+            "SO": {
+              "items": 0
+            },
+            "SR": {
+              "items": 0
+            },
+            "SS": {
+              "items": 0
+            },
+            "SV": {
+              "items": 0
+            },
+            "SY": {
+              "items": 0
+            },
+            "TD": {
+              "items": 0
+            },
+            "TG": {
+              "items": 0
+            },
+            "TH": {
+              "items": 0
+            },
+            "TJ": {
+              "items": 0
+            },
+            "TN": {
+              "items": 0
+            },
+            "TR": {
+              "items": 0
+            },
+            "TT": {
+              "items": 0
+            },
+            "UA": {
+              "items": 0
+            },
+            "UG": {
+              "items": 0
+            },
+            "US": {
+              "items": 0
+            },
+            "UY": {
+              "items": 0
+            },
+            "UZ": {
+              "items": 0
+            },
+            "VE": {
+              "items": 0
+            },
+            "VI": {
+              "items": 0
+            },
+            "VN": {
+              "items": 0
+            },
+            "VU": {
+              "items": 0
+            },
+            "XK": {
+              "items": 0
+            },
+            "YE": {
+              "items": 0
+            },
+            "ZA": {
+              "items": 0
+            },
+            "ZM": {
+              "items": 0
+            },
+            "ZW": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -4004,169 +6137,169 @@
         "/"
       ],
       "countries": [
-        "Oman",
-        "Kenya",
-        "Italy",
-        "Botswana",
-        "Honduras",
-        "Ireland",
-        "Spain",
-        "Guinea",
-        "Afghanistan",
-        "Chile",
-        "Central African Republic",
-        "Cambodia",
-        "Croatia",
-        "Liberia",
-        "Vanuatu",
-        "Turkey",
-        "Bosnia and Herzegovina",
-        "Hungary",
-        "Niger",
-        "Nigeria",
-        "Cuba",
-        "Togo",
         "Kyrgyzstan",
-        "Slovakia",
-        "Belgium",
-        "Iceland",
-        "Singapore",
-        "Bermuda",
-        "Colombia",
-        "Brazil",
-        "Moldova",
-        "Montenegro",
-        "Japan",
-        "Bulgaria",
-        "Nepal",
-        "Equatorial Guinea",
-        "Libya",
-        "Argentina",
-        "Greece",
-        "Burundi",
-        "Uganda",
-        "Turkmenistan",
-        "Czechia",
-        "Estonia",
-        "New Zealand",
-        "Kosovo",
-        "Ecuador",
-        "Sri Lanka",
-        "Namibia",
-        "Falkland Islands",
-        "Morocco",
-        "Sweden",
-        "Lebanon",
-        "Romania",
-        "Tunisia",
-        "Egypt",
-        "Bhutan",
-        "Uzbekistan",
-        "Peru",
-        "Malaysia",
-        "Germany",
-        "Bolivia",
-        "Syria",
-        "Slovenia",
-        "Sierra Leone",
-        "Senegal",
-        "Taiwan",
-        "Guatemala",
-        "Panama",
         "South Sudan",
-        "Haiti",
-        "Burkina Faso",
-        "Somalia",
-        "Thailand",
-        "Chad",
-        "Ethiopia",
-        "Cameroon",
-        "Saudi Arabia",
-        "France",
-        "South Korea",
-        "New Caledonia",
-        "Armenia",
-        "Latvia",
-        "Belarus",
-        "Portugal",
-        "United Arab Emirates",
-        "Lithuania",
-        "Madagascar",
-        "Solomon Islands",
-        "Ukraine",
-        "North Macedonia",
-        "Trinidad and Tobago",
-        "Brunei",
-        "Nicaragua",
-        "Benin",
-        "Monaco",
-        "Australia",
-        "Canada",
-        "Zambia",
-        "Georgia",
-        "Malawi",
-        "Lesotho",
-        "Austria",
-        "Malta",
-        "Angola",
-        "Kazakhstan",
-        "Poland",
-        "India",
-        "Israel",
-        "South Africa",
-        "Greenland",
-        "Netherlands",
-        "Dominican Republic",
-        "Costa Rica",
-        "Laos",
-        "Pakistan",
-        "Yemen",
-        "Albania",
-        "Guyana",
-        "Qatar",
-        "Azerbaijan",
-        "Denmark",
-        "Uruguay",
-        "Myanmar",
-        "Bangladesh",
-        "United Kingdom",
-        "China",
-        "Kuwait",
         "Algeria",
-        "Venezuela",
-        "Fiji",
-        "Mauritania",
-        "Philippines",
-        "Mozambique",
+        "Bolivia",
+        "Iran",
+        "Norway",
+        "Bangladesh",
+        "Australia",
+        "Madagascar",
+        "Tunisia",
+        "Turkey",
+        "Belarus",
+        "Nicaragua",
+        "Argentina",
+        "Chad",
+        "Kenya",
+        "Taiwan",
+        "Trinidad and Tobago",
+        "Malta",
+        "Thailand",
+        "Ukraine",
+        "Belize",
+        "Guatemala",
+        "North Macedonia",
+        "Niger",
+        "Bosnia and Herzegovina",
+        "Central African Republic",
+        "Ethiopia",
+        "Angola",
+        "Austria",
+        "Mali",
+        "Germany",
+        "Costa Rica",
+        "Finland",
+        "Guinea",
+        "Gabon",
+        "Uzbekistan",
+        "Cuba",
+        "Moldova",
+        "Egypt",
+        "Liberia",
+        "Benin",
+        "Azerbaijan",
+        "France",
+        "Somalia",
+        "Gambia",
+        "Mongolia",
+        "Brunei",
+        "Yemen",
+        "Kazakhstan",
+        "Djibouti",
+        "Afghanistan",
+        "Greenland",
+        "Laos",
+        "United States of America",
+        "China",
+        "Lithuania",
+        "Togo",
+        "United Kingdom",
+        "Mexico",
+        "Uruguay",
+        "Switzerland",
+        "Kuwait",
+        "Panama",
+        "Hungary",
+        "Bulgaria",
+        "Italy",
+        "Greece",
+        "Singapore",
+        "Turkmenistan",
+        "Haiti",
+        "New Caledonia",
+        "Vanuatu",
+        "Cyprus",
+        "Croatia",
+        "Ecuador",
+        "Myanmar",
+        "Solomon Islands",
+        "Israel",
+        "Burkina Faso",
+        "Denmark",
+        "Chile",
+        "Iceland",
+        "Cambodia",
+        "Japan",
+        "United Arab Emirates",
+        "Romania",
+        "El Salvador",
+        "Dominican Republic",
+        "Malaysia",
+        "Libya",
         "Russia",
         "Ghana",
-        "Jordan",
-        "Jamaica",
+        "Sierra Leone",
         "Suriname",
-        "Belize",
-        "Gambia",
-        "Iran",
-        "Papua New Guinea",
-        "Mali",
-        "United States of America",
-        "Cyprus",
-        "Luxembourg",
-        "Switzerland",
-        "Serbia",
-        "El Salvador",
-        "Indonesia",
-        "Tajikistan",
-        "Paraguay",
+        "Estonia",
+        "Czechia",
+        "Burundi",
+        "Netherlands",
+        "Belgium",
         "Iraq",
-        "Mongolia",
-        "Finland",
-        "Rwanda",
-        "Djibouti",
-        "Mexico",
-        "Gabon",
-        "Sudan",
+        "New Zealand",
+        "Saudi Arabia",
+        "Poland",
+        "Paraguay",
+        "Indonesia",
+        "Senegal",
+        "Bermuda",
+        "Lesotho",
+        "Syria",
+        "Ireland",
+        "Albania",
+        "Qatar",
+        "Uganda",
+        "Namibia",
+        "Colombia",
+        "Nigeria",
+        "Bhutan",
+        "Philippines",
+        "Fiji",
+        "South Africa",
+        "Botswana",
+        "Venezuela",
+        "Kosovo",
+        "Luxembourg",
+        "Slovenia",
+        "Georgia",
+        "Jordan",
+        "Morocco",
+        "Canada",
+        "Brazil",
+        "Montenegro",
+        "Armenia",
+        "Slovakia",
+        "Mauritania",
+        "Equatorial Guinea",
+        "Malawi",
+        "Cameroon",
+        "Monaco",
+        "Tajikistan",
         "Vietnam",
-        "Norway"
+        "Jamaica",
+        "Nepal",
+        "Sri Lanka",
+        "Pakistan",
+        "Falkland Islands",
+        "Oman",
+        "Sudan",
+        "Zambia",
+        "Latvia",
+        "Mozambique",
+        "Spain",
+        "Rwanda",
+        "Sweden",
+        "Peru",
+        "India",
+        "Portugal",
+        "Papua New Guinea",
+        "Honduras",
+        "South Korea",
+        "Lebanon",
+        "Guyana",
+        "Serbia"
       ],
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/OW_Covid_19_vaccinations/OW_Covid_19_vaccinations_photo.jpg"
@@ -4181,7 +6314,503 @@
       ],
       "insituSources": [
         "Other"
-      ]
+      ],
+      "stats": {
+        "OW_Covid_19_vaccinations_trilateral": {
+          "items": 0,
+          "locations": {
+            "AE": {
+              "items": 0
+            },
+            "AF": {
+              "items": 0
+            },
+            "AL": {
+              "items": 0
+            },
+            "AM": {
+              "items": 0
+            },
+            "AO": {
+              "items": 0
+            },
+            "AR": {
+              "items": 0
+            },
+            "AT": {
+              "items": 0
+            },
+            "AU": {
+              "items": 0
+            },
+            "AZ": {
+              "items": 0
+            },
+            "BA": {
+              "items": 0
+            },
+            "BD": {
+              "items": 0
+            },
+            "BE": {
+              "items": 0
+            },
+            "BF": {
+              "items": 0
+            },
+            "BG": {
+              "items": 0
+            },
+            "BI": {
+              "items": 0
+            },
+            "BJ": {
+              "items": 0
+            },
+            "BM": {
+              "items": 0
+            },
+            "BN": {
+              "items": 0
+            },
+            "BO": {
+              "items": 0
+            },
+            "BR": {
+              "items": 0
+            },
+            "BT": {
+              "items": 0
+            },
+            "BW": {
+              "items": 0
+            },
+            "BY": {
+              "items": 0
+            },
+            "BZ": {
+              "items": 0
+            },
+            "CA": {
+              "items": 0
+            },
+            "CF": {
+              "items": 0
+            },
+            "CH": {
+              "items": 0
+            },
+            "CL": {
+              "items": 0
+            },
+            "CM": {
+              "items": 0
+            },
+            "CN": {
+              "items": 0
+            },
+            "CO": {
+              "items": 0
+            },
+            "CR": {
+              "items": 0
+            },
+            "CU": {
+              "items": 0
+            },
+            "CY": {
+              "items": 0
+            },
+            "CZ": {
+              "items": 0
+            },
+            "DE": {
+              "items": 0
+            },
+            "DJ": {
+              "items": 0
+            },
+            "DK": {
+              "items": 0
+            },
+            "DO": {
+              "items": 0
+            },
+            "DZ": {
+              "items": 0
+            },
+            "EC": {
+              "items": 0
+            },
+            "EE": {
+              "items": 0
+            },
+            "EG": {
+              "items": 0
+            },
+            "ES": {
+              "items": 0
+            },
+            "ET": {
+              "items": 0
+            },
+            "FI": {
+              "items": 0
+            },
+            "FJ": {
+              "items": 0
+            },
+            "FK": {
+              "items": 0
+            },
+            "FR": {
+              "items": 0
+            },
+            "GA": {
+              "items": 0
+            },
+            "GB": {
+              "items": 0
+            },
+            "GE": {
+              "items": 0
+            },
+            "GH": {
+              "items": 0
+            },
+            "GL": {
+              "items": 0
+            },
+            "GM": {
+              "items": 0
+            },
+            "GN": {
+              "items": 0
+            },
+            "GQ": {
+              "items": 0
+            },
+            "GR": {
+              "items": 0
+            },
+            "GT": {
+              "items": 0
+            },
+            "GY": {
+              "items": 0
+            },
+            "HN": {
+              "items": 0
+            },
+            "HR": {
+              "items": 0
+            },
+            "HT": {
+              "items": 0
+            },
+            "HU": {
+              "items": 0
+            },
+            "ID": {
+              "items": 0
+            },
+            "IE": {
+              "items": 0
+            },
+            "IL": {
+              "items": 0
+            },
+            "IN": {
+              "items": 0
+            },
+            "IQ": {
+              "items": 0
+            },
+            "IR": {
+              "items": 0
+            },
+            "IS": {
+              "items": 0
+            },
+            "IT": {
+              "items": 0
+            },
+            "JM": {
+              "items": 0
+            },
+            "JO": {
+              "items": 0
+            },
+            "JP": {
+              "items": 0
+            },
+            "KE": {
+              "items": 0
+            },
+            "KG": {
+              "items": 0
+            },
+            "KH": {
+              "items": 0
+            },
+            "KR": {
+              "items": 0
+            },
+            "KW": {
+              "items": 0
+            },
+            "KZ": {
+              "items": 0
+            },
+            "LA": {
+              "items": 0
+            },
+            "LB": {
+              "items": 0
+            },
+            "LK": {
+              "items": 0
+            },
+            "LR": {
+              "items": 0
+            },
+            "LS": {
+              "items": 0
+            },
+            "LT": {
+              "items": 0
+            },
+            "LU": {
+              "items": 0
+            },
+            "LV": {
+              "items": 0
+            },
+            "LY": {
+              "items": 0
+            },
+            "MA": {
+              "items": 0
+            },
+            "MC": {
+              "items": 0
+            },
+            "MD": {
+              "items": 0
+            },
+            "ME": {
+              "items": 0
+            },
+            "MG": {
+              "items": 0
+            },
+            "MK": {
+              "items": 0
+            },
+            "ML": {
+              "items": 0
+            },
+            "MM": {
+              "items": 0
+            },
+            "MN": {
+              "items": 0
+            },
+            "MR": {
+              "items": 0
+            },
+            "MT": {
+              "items": 0
+            },
+            "MW": {
+              "items": 0
+            },
+            "MX": {
+              "items": 0
+            },
+            "MY": {
+              "items": 0
+            },
+            "MZ": {
+              "items": 0
+            },
+            "NA": {
+              "items": 0
+            },
+            "NC": {
+              "items": 0
+            },
+            "NE": {
+              "items": 0
+            },
+            "NG": {
+              "items": 0
+            },
+            "NI": {
+              "items": 0
+            },
+            "NL": {
+              "items": 0
+            },
+            "NO": {
+              "items": 0
+            },
+            "NP": {
+              "items": 0
+            },
+            "NZ": {
+              "items": 0
+            },
+            "OM": {
+              "items": 0
+            },
+            "PA": {
+              "items": 0
+            },
+            "PE": {
+              "items": 0
+            },
+            "PG": {
+              "items": 0
+            },
+            "PH": {
+              "items": 0
+            },
+            "PK": {
+              "items": 0
+            },
+            "PL": {
+              "items": 0
+            },
+            "PT": {
+              "items": 0
+            },
+            "PY": {
+              "items": 0
+            },
+            "QA": {
+              "items": 0
+            },
+            "RO": {
+              "items": 0
+            },
+            "RS": {
+              "items": 0
+            },
+            "RU": {
+              "items": 0
+            },
+            "RW": {
+              "items": 0
+            },
+            "SA": {
+              "items": 0
+            },
+            "SB": {
+              "items": 0
+            },
+            "SD": {
+              "items": 0
+            },
+            "SE": {
+              "items": 0
+            },
+            "SG": {
+              "items": 0
+            },
+            "SI": {
+              "items": 0
+            },
+            "SK": {
+              "items": 0
+            },
+            "SL": {
+              "items": 0
+            },
+            "SN": {
+              "items": 0
+            },
+            "SO": {
+              "items": 0
+            },
+            "SR": {
+              "items": 0
+            },
+            "SS": {
+              "items": 0
+            },
+            "SV": {
+              "items": 0
+            },
+            "SY": {
+              "items": 0
+            },
+            "TD": {
+              "items": 0
+            },
+            "TG": {
+              "items": 0
+            },
+            "TH": {
+              "items": 0
+            },
+            "TJ": {
+              "items": 0
+            },
+            "TM": {
+              "items": 0
+            },
+            "TN": {
+              "items": 0
+            },
+            "TR": {
+              "items": 0
+            },
+            "TT": {
+              "items": 0
+            },
+            "TW": {
+              "items": 0
+            },
+            "UA": {
+              "items": 0
+            },
+            "UG": {
+              "items": 0
+            },
+            "US": {
+              "items": 0
+            },
+            "UY": {
+              "items": 0
+            },
+            "UZ": {
+              "items": 0
+            },
+            "VE": {
+              "items": 0
+            },
+            "VN": {
+              "items": 0
+            },
+            "VU": {
+              "items": 0
+            },
+            "XK": {
+              "items": 0
+            },
+            "YE": {
+              "items": 0
+            },
+            "ZA": {
+              "items": 0
+            },
+            "ZM": {
+              "items": 0
+            }
+          }
+        }
+      }
     },
     {
       "rel": "child",
@@ -4218,7 +6847,12 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "FNF_Palsar": {
+          "items": 4
+        }
+      }
     },
     {
       "rel": "child",
@@ -4250,7 +6884,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "Modis_SNPP_2023": {
+          "items": 365
+        }
+      }
     },
     {
       "rel": "child",
@@ -4303,6 +6942,11 @@
           3299207.53,
           3333134.03
         ]
+      },
+      "stats": {
+        "ADD_West_Antarctica_S1": {
+          "items": 244
+        }
       }
     },
     {
@@ -4330,8 +6974,8 @@
         "OLI"
       ],
       "cities": [
-        "Thwaites Glacier",
-        "Pine Island"
+        "Pine Island",
+        "Thwaites Glacier"
       ],
       "countries": [
         "AQ"
@@ -4360,6 +7004,19 @@
       "eodash:mapProjection": {
         "name": "EPSG:5042",
         "def": "+proj=stere +lat_0=-90 +lon_0=0 +k=0.994 +x_0=2000000 +y_0=2000000 +datum=WGS84 +units=m +no_defs +type=crs"
+      },
+      "stats": {
+        "ADD_Landsat_L2_Antarctica": {
+          "items": 92,
+          "locations": {
+            "ADD_L2_Pine_Island": {
+              "items": 43
+            },
+            "ADD_L2_Thwaites": {
+              "items": 49
+            }
+          }
+        }
       }
     },
     {
@@ -4417,6 +7074,11 @@
           3299207.53,
           3333134.03
         ]
+      },
+      "stats": {
+        "ADD_Melt_Duration": {
+          "items": 15
+        }
       }
     },
     {
@@ -4471,6 +7133,11 @@
           3299207.53,
           3333134.03
         ]
+      },
+      "stats": {
+        "ADD_Melt_Onset": {
+          "items": 15
+        }
       }
     },
     {
@@ -4525,6 +7192,11 @@
           3299207.53,
           3333134.03
         ]
+      },
+      "stats": {
+        "ADD_Melt_Season_End": {
+          "items": 15
+        }
       }
     },
     {
@@ -4579,6 +7251,11 @@
           3299207.53,
           3333134.03
         ]
+      },
+      "stats": {
+        "ADD_Meltmap": {
+          "items": 783
+        }
       }
     },
     {
@@ -4612,7 +7289,12 @@
       ],
       "agency": [
         "EURAC"
-      ]
+      ],
+      "stats": {
+        "ESDL_Hydrology_SM": {
+          "items": 2006
+        }
+      }
     },
     {
       "rel": "child",
@@ -4652,7 +7334,12 @@
         "CPC",
         "model",
         "ERA5"
-      ]
+      ],
+      "stats": {
+        "ESDL_Hydrology_Precipitation": {
+          "items": 1825
+        }
+      }
     },
     {
       "rel": "child",
@@ -4687,7 +7374,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "S14Amazonas_detections": {
+          "items": 59
+        }
+      }
     },
     {
       "rel": "child",
@@ -4703,7 +7395,12 @@
       "subcode": "EPA_Field_burning_Monthly",
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/EPA_Field_burning_Monthly/thumbnail.jpg"
-      ]
+      ],
+      "stats": {
+        "EPA_Field_burning_Monthly": {
+          "items": 12
+        }
+      }
     },
     {
       "rel": "child",
@@ -4719,7 +7416,12 @@
       "subcode": "EPA_Forest_fire_Methane_Daily",
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/EPA_Forest_fire_Methane_Daily/thumbnail.jpg"
-      ]
+      ],
+      "stats": {
+        "EPA_Forest_fire_Methane_Daily": {
+          "items": 366
+        }
+      }
     },
     {
       "rel": "child",
@@ -4735,7 +7437,12 @@
       "subcode": "EPA_Forest_fire_Methane_Yearly",
       "thumbnail": [
         "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/EPA_Forest_fire_Methane_Yearly/thumbnail.jpg"
-      ]
+      ],
+      "stats": {
+        "EPA_Forest_fire_Methane_Yearly": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -4778,7 +7485,12 @@
       "agency": [
         "ESA",
         "NASA"
-      ]
+      ],
+      "stats": {
+        "HLS_NDVI": {
+          "items": 2
+        }
+      }
     },
     {
       "rel": "child",
@@ -4812,7 +7524,12 @@
       ],
       "agency": [
         "NASA"
-      ]
+      ],
+      "stats": {
+        "LIS_Global_DA_Evap": {
+          "items": 7062
+        }
+      }
     },
     {
       "rel": "child",
@@ -4850,7 +7567,12 @@
       ],
       "otherSources": [
         "Other"
-      ]
+      ],
+      "stats": {
+        "JAXA_Nighttimelevel_Urban": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -4888,7 +7610,12 @@
       ],
       "otherSources": [
         "Other"
-      ]
+      ],
+      "stats": {
+        "JAXA_Nighttimelevel_Rural": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -4943,6 +7670,11 @@
           5314763.31,
           5314763.31
         ]
+      },
+      "stats": {
+        "4D_Greenland_Melt_Duration": {
+          "items": 15
+        }
       }
     },
     {
@@ -4998,6 +7730,11 @@
           5314763.31,
           5314763.31
         ]
+      },
+      "stats": {
+        "4D_Greenland_Melt_Onset": {
+          "items": 15
+        }
       }
     },
     {
@@ -5054,6 +7791,11 @@
           5314763.31,
           5314763.31
         ]
+      },
+      "stats": {
+        "4D_Greenland_Melt_Season_End": {
+          "items": 15
+        }
       }
     },
     {
@@ -5110,6 +7852,11 @@
           5314763.31,
           5314763.31
         ]
+      },
+      "stats": {
+        "4D_Greenland_Meltmap": {
+          "items": 783
+        }
       }
     },
     {
@@ -5146,7 +7893,12 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "ENSST_by_GCOM-W-AMSR_JAXA": {
+          "items": 94
+        }
+      }
     },
     {
       "rel": "child",
@@ -5178,7 +7930,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Sentinel-3-SLSTR-L2-LST": {
+          "items": 92
+        }
+      }
     },
     {
       "rel": "child",
@@ -5215,7 +7972,12 @@
         "European Commission",
         "ESA",
         "NASA"
-      ]
+      ],
+      "stats": {
+        "SSLC1_Seasonal_S1_AMP_hv_interferometric_coherence": {
+          "items": 4
+        }
+      }
     },
     {
       "rel": "child",
@@ -5252,7 +8014,12 @@
         "European Commission",
         "ESA",
         "NASA"
-      ]
+      ],
+      "stats": {
+        "SSLC2_Seasonal_S1_COH12_hh_interferometric_coherence": {
+          "items": 4
+        }
+      }
     },
     {
       "rel": "child",
@@ -5287,7 +8054,12 @@
       ],
       "otherSources": [
         "ORAS5"
-      ]
+      ],
+      "stats": {
+        "Ocean_Heat_Content_upper_300m": {
+          "items": 114
+        }
+      }
     },
     {
       "rel": "child",
@@ -5315,7 +8087,12 @@
       ],
       "otherSources": [
         "ECOSTRESS"
-      ]
+      ],
+      "stats": {
+        "NASA_ECOSTRESS_LST": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -5349,7 +8126,12 @@
       ],
       "agency": [
         "JAXA"
-      ]
+      ],
+      "stats": {
+        "alos2_floods": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -5391,7 +8173,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "smos_ocean_salinity": {
+          "items": 52
+        }
+      }
     },
     {
       "rel": "child",
@@ -5437,7 +8224,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "smos_soil_moisture": {
+          "items": 52
+        }
+      }
     },
     {
       "rel": "child",
@@ -5467,7 +8259,12 @@
         "NDVI",
         "monitoring",
         "MODIS"
-      ]
+      ],
+      "stats": {
+        "ndvi_deepESDL": {
+          "items": 1978
+        }
+      }
     },
     {
       "rel": "child",
@@ -5498,7 +8295,12 @@
       ],
       "agency": [
         "MethaneSAT LLC"
-      ]
+      ],
+      "stats": {
+        "methanesat-l4-dispersed-area-emissions": {
+          "items": 0
+        }
+      }
     },
     {
       "rel": "child",
@@ -5539,7 +8341,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Absorbing Aerosol Index (AAI) by Sentinel-5P TROPOMI (Daily)": {
+          "items": 2835
+        }
+      }
     },
     {
       "rel": "child",
@@ -5579,7 +8386,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Aerosol Layer Height (ALH) by Sentinel-5P TROPOMI (Daily)": {
+          "items": 2473
+        }
+      }
     },
     {
       "rel": "child",
@@ -5619,7 +8431,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Aerosol Optical Depth (AOD) by Sentinel-5P TROPOMI (Daily)": {
+          "items": 2705
+        }
+      }
     },
     {
       "rel": "child",
@@ -5655,7 +8472,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Anthropogenic SO₂ COBRA (PBL) by Sentinel-5P TROPOMI (Daily)": {
+          "items": 148
+        }
+      }
     },
     {
       "rel": "child",
@@ -5693,7 +8515,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Cloud Fraction (CF) by Sentinel-5P TROPOMI (Daily)": {
+          "items": 2
+        }
+      }
     },
     {
       "rel": "child",
@@ -5731,7 +8558,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Cloud Top Height by Sentinel-5P TROPOMI (Daily)": {
+          "items": 2906
+        }
+      }
     },
     {
       "rel": "child",
@@ -5768,7 +8600,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Kd Ocean Colour Blue by Sentinel-5P TROPOMI (Daily)": {
+          "items": 2900
+        }
+      }
     },
     {
       "rel": "child",
@@ -5806,7 +8643,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Kd Ocean Colour UVA by Sentinel-5P TROPOMI (Daily)": {
+          "items": 2901
+        }
+      }
     },
     {
       "rel": "child",
@@ -5844,7 +8686,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Kd Ocean Colour UVAB by Sentinel-5P TROPOMI (Daily)": {
+          "items": 247
+        }
+      }
     },
     {
       "rel": "child",
@@ -5886,7 +8733,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Solar Induced Fluorescence (SIF) by Sentinel-5P TROPOMI (Daily)": {
+          "items": 2860
+        }
+      }
     },
     {
       "rel": "child",
@@ -5926,7 +8778,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column BrO by Sentinel-5P TROPOMI (Daily)": {
+          "items": 2731
+        }
+      }
     },
     {
       "rel": "child",
@@ -5966,7 +8823,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Tropospheric Column HCHO by Sentinel-5P TROPOMI (Daily)": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -6006,7 +8868,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Tropospheric Column NO₂ by Sentinel-5P TROPOMI (Daily)": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -6046,7 +8913,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Volcanic SO₂ (7km) by Sentinel-5P TROPOMI (Daily)": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -6088,7 +8960,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Volcanic SO₂ (7km) NRT by Sentinel-5P TROPOMI (Daily)": {
+          "items": 7
+        }
+      }
     },
     {
       "rel": "child",
@@ -6130,7 +9007,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Volcanic SO₂ COBRA (7km) NRT by Sentinel-5P TROPOMI (Daily)": {
+          "items": 2
+        }
+      }
     },
     {
       "rel": "child",
@@ -6169,7 +9051,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column CH₄ by Sentinel-5P TROPOMI (Daily)": {
+          "items": 32
+        }
+      }
     },
     {
       "rel": "child",
@@ -6209,7 +9096,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column CH₄ – WFMD (Daily)": {
+          "items": 2
+        }
+      }
     },
     {
       "rel": "child",
@@ -6249,7 +9141,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column CHOCHO by Sentinel-5P TROPOMI (Daily)": {
+          "items": 28
+        }
+      }
     },
     {
       "rel": "child",
@@ -6285,7 +9182,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Sentinel-5P Total Column CO (Daily)": {
+          "items": 3
+        }
+      }
     },
     {
       "rel": "child",
@@ -6325,7 +9227,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column O₃ by Sentinel-5P TROPOMI (Daily)": {
+          "items": 1
+        }
+      }
     },
     {
       "rel": "child",
@@ -6366,7 +9273,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Absorbing Aerosol Index (AAI) by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 44
+        }
+      }
     },
     {
       "rel": "child",
@@ -6406,7 +9318,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Aerosol Layer Height (ALH) by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 50
+        }
+      }
     },
     {
       "rel": "child",
@@ -6444,7 +9361,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Cloud Fraction (CF) by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 9
+        }
+      }
     },
     {
       "rel": "child",
@@ -6484,7 +9406,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column BrO by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 95
+        }
+      }
     },
     {
       "rel": "child",
@@ -6523,7 +9450,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column CH₄ by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 2
+        }
+      }
     },
     {
       "rel": "child",
@@ -6564,7 +9496,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column CH₄ WFMD by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 2
+        }
+      }
     },
     {
       "rel": "child",
@@ -6604,7 +9541,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column CHOCHO by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 3
+        }
+      }
     },
     {
       "rel": "child",
@@ -6642,7 +9584,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Cloud Top Height by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 2
+        }
+      }
     },
     {
       "rel": "child",
@@ -6683,7 +9630,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Solar Induced Fluorescence (SIF) by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 3
+        }
+      }
     },
     {
       "rel": "child",
@@ -6723,7 +9675,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column CO by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 2
+        }
+      }
     },
     {
       "rel": "child",
@@ -6763,7 +9720,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column NO₂ by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 2
+        }
+      }
     },
     {
       "rel": "child",
@@ -6803,7 +9765,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column O₃ by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 2
+        }
+      }
     },
     {
       "rel": "child",
@@ -6842,7 +9809,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column Water Vapour by Sentinel-5P TROPOMI (Monthly)": {
+          "items": 3
+        }
+      }
     },
     {
       "rel": "child",
@@ -6881,7 +9853,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Total Column Water Vapour by Sentinel-5P TROPOMI (Daily)": {
+          "items": 33
+        }
+      }
     },
     {
       "rel": "child",
@@ -6902,7 +9879,12 @@
       ],
       "agency": [
         "ESA"
-      ]
+      ],
+      "stats": {
+        "Sentinel-5P Absorbing Aerosol Index (season)": {
+          "items": 7
+        }
+      }
     },
     {
       "rel": "self",

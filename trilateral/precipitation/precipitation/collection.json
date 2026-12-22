@@ -31,7 +31,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Monthly precipitation product",
   "eox:colorlegend": {
@@ -151,6 +152,9 @@
     "JPSS-1"
   ],
   "endpointtype": "WMS_Time",
+  "stats:items": {
+    "count": 54
+  },
   "title": "Precipitation from GSMaP",
   "extent": {
     "spatial": {
@@ -187,7 +191,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 15196,
+      "file:size": 15147,
       "roles": [
         "collection-mirror"
       ]

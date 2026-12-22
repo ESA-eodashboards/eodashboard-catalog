@@ -108,6 +108,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Mean NO2 column density based on OMI data [10^15 mol/cm²]",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_NO2_monthly/N1_NO2_monthly.jpg",
   "themes": [
@@ -131,6 +134,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/veda_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_NO2_trilateral/chart.json",
+  "stats:items": {
+    "count": 93
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Nitrogen Dioxide (Monthly)",
   "extent": {
     "spatial": {

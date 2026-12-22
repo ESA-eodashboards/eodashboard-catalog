@@ -102,6 +102,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "eox:colorlegend": {
     "domain": [
       0.0,
@@ -403,6 +406,12 @@
   "satellite": [
     "Sentinel-5P"
   ],
+  "stats:items": {
+    "count": 148
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Anthropogenic SO₂ COBRA (PBL) by Sentinel-5P TROPOMI (Daily)",
   "extent": {
     "spatial": {

@@ -133,6 +133,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "CO2 emissions over large cities [ppmv]",
   "eox:colorlegend": {
     "domain": [
@@ -184,6 +187,12 @@
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/N2_greenhouse_gases/chart.json",
+  "stats:items": {
+    "count": 53
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Carbon Dioxide at city level from GOSAT",
   "extent": {
     "spatial": {
@@ -226,24 +235,24 @@
       "GOSAT"
     ],
     "sensor": [
-      "TANSO-CAI",
-      "TANSO-FTS"
+      "TANSO-FTS",
+      "TANSO-CAI"
     ],
     "cities": [
-      "Beijing",
-      "Mumbai",
-      "Tokyo",
-      "New Delhi",
-      "New York",
       "Dhaka",
-      "Shanghai"
+      "Mumbai",
+      "Beijing",
+      "Tokyo",
+      "Shanghai",
+      "New Delhi",
+      "New York"
     ],
     "countries": [
-      "BD",
       "JP",
+      "CN",
       "IN",
-      "US",
-      "CN"
+      "BD",
+      "US"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N2_greenhouse_gases/N2_greenhouse_gases.jpg"

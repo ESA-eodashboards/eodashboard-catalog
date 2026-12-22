@@ -78,6 +78,9 @@
       "title": "Total suspended matter from Sentinel-3"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Total suspended matter maps",
   "eox:colorlegend": {
     "domain": [
@@ -120,6 +123,12 @@
     "Sentinel-3"
   ],
   "endpointtype": "Sentinel Hub_byoc",
+  "stats:items": {
+    "count": 1250
+  },
+  "stats:collections": {
+    "count": 4
+  },
   "title": "Total suspended matter from Sentinel-3",
   "extent": {
     "spatial": {

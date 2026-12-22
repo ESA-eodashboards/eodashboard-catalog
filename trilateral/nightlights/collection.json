@@ -107,6 +107,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "30-meter Black Marble High Definition (HD) nighttime lights",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N5_nightlights/N5_nightlights.jpg",
   "themes": [
@@ -129,6 +132,12 @@
     "Suomi"
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
+  "stats:items": {
+    "count": 1074
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Nightlights from SUOMI-NPP",
   "extent": {
     "spatial": {

@@ -136,6 +136,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Chlorophyll-a concentration time series",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3b_water_quality_chl_chart/N3b_water_quality_chl_chart.jpg",
   "themes": [
@@ -174,6 +177,12 @@
   ],
   "eodash:jsonform": "https://santilland.github.io/process_example/definitions/geodbform.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/N3b_water_quality_chl_chart/chart.json",
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Chlorophyll-a concentration",
   "extent": {
     "spatial": {
@@ -218,9 +227,9 @@
       "water"
     ],
     "satellite": [
+      "Sentinel-3",
       "GCOM-C",
-      "Acqua",
-      "Sentinel-3"
+      "Acqua"
     ],
     "sensor": [
       "SGLI",
@@ -228,16 +237,16 @@
       "MODIS"
     ],
     "cities": [
-      "Tokyo, chl-a",
-      "Kobe, chl-a",
-      "Venice",
       "Nagoya, chl-a",
-      "New York"
+      "Kobe, chl-a",
+      "New York",
+      "Tokyo, chl-a",
+      "Venice"
     ],
     "countries": [
-      "US",
+      "IT",
       "JP",
-      "IT"
+      "US"
     ],
     "thumbnail": [
       "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3b_water_quality_chl_chart/N3b_water_quality_chl_chart.jpg"

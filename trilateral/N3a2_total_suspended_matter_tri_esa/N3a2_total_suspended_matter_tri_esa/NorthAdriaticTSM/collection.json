@@ -104,7 +104,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Total suspended matter maps",
   "eox:colorlegend": {
@@ -148,6 +149,9 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/sh_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N3a2_total_suspended_matter_tri_esa/chart.json",
+  "stats:items": {
+    "count": 311
+  },
   "title": "North Adriatic",
   "extent": {
     "spatial": {
@@ -185,7 +189,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 50040,
+      "file:size": 54374,
       "roles": [
         "collection-mirror"
       ]

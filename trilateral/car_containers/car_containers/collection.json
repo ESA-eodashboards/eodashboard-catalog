@@ -98,7 +98,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "locations": true,
   "subtitle": "Change in the number of new cars at automobile factory",
@@ -148,6 +149,12 @@
     "Sentinel-1"
   ],
   "endpointtype": "tipg",
+  "stats:items": {
+    "count": 227
+  },
+  "stats:collections": {
+    "count": 8
+  },
   "title": "Car containers",
   "extent": {
     "spatial": {

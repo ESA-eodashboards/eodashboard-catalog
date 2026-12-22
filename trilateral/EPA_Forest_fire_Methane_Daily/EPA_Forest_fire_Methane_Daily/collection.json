@@ -25,7 +25,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Daily emissions from sector 5 from forest fires for 2012, gridded.",
   "eodash:stories": {
@@ -298,6 +299,9 @@
     }
   },
   "endpointtype": "VEDA_cog",
+  "stats:items": {
+    "count": 366
+  },
   "title": "Forest Fires daily - EPA Methane Emissions 2012",
   "extent": {
     "spatial": {
@@ -325,7 +329,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 65132,
+      "file:size": 69442,
       "roles": [
         "collection-mirror"
       ]

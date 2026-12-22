@@ -109,6 +109,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "NDVI calculated from Harmonized Landsat and Sentinel-2",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/HLS_NDVI/thumbnail.jpg",
   "themes": [
@@ -137,6 +140,12 @@
     "Sentinel-2",
     "Landsat"
   ],
+  "stats:items": {
+    "count": 2
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "NDVI from HLS",
   "extent": {
     "spatial": {

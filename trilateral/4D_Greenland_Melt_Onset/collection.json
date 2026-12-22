@@ -127,7 +127,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:citation": "Citing the data:\nLindsley, R. D. and Long, D. G. (2010): Standard BYU ASCAT land/ice image products. Microwave Earth Remote Sensing Laboratory, 3\n",
   "subtitle": "Greenland Melt Onset from 4D Greenland",
@@ -232,6 +233,12 @@
       5314763.31,
       5314763.31
     ]
+  },
+  "stats:items": {
+    "count": 15
+  },
+  "stats:collections": {
+    "count": 1
   },
   "title": "Greenland Melt Onset",
   "extent": {

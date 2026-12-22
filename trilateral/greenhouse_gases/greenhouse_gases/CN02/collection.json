@@ -73,7 +73,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/empty_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/N2_greenhouse_gases/chart.json",
@@ -125,6 +126,9 @@
   "satellite": [
     "GOSAT"
   ],
+  "stats:items": {
+    "count": 7
+  },
   "title": "Shanghai - greenhouse_gases",
   "extent": {
     "spatial": {
@@ -161,7 +165,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 13159,
+      "file:size": 13124,
       "roles": [
         "collection-mirror"
       ]

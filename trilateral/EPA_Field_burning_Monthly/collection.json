@@ -91,7 +91,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Emissions from sector 4F from agricultural field burning (monthly), gridded",
   "eodash:stories": {
@@ -137,6 +138,12 @@
   "subcode": "EPA_Field_burning_Monthly",
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/veda_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/EPA_Field_burning_Monthly/chart.json",
+  "stats:items": {
+    "count": 12
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Field Burning monthly - EPA Methane Emissions 2012",
   "extent": {
     "spatial": {

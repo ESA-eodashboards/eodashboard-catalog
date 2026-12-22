@@ -32,7 +32,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eox:colorlegend": {
     "domain": [
@@ -101,6 +102,9 @@
   ],
   "proj:epsg": 3857,
   "endpointtype": "Sentinel Hub_byoc",
+  "stats:items": {
+    "count": 94
+  },
   "title": "Sea Surface Temperature (GCOM-W)",
   "extent": {
     "spatial": {
@@ -151,7 +155,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 27860,
+      "file:size": 29148,
       "roles": [
         "collection-mirror"
       ]

@@ -25,7 +25,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/file/v2.1.0/schema.json",
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eodash:rasterform": {
     "jsonform": {
@@ -279,6 +280,9 @@
     "Other"
   ],
   "endpointtype": "xcube_zarr",
+  "stats:items": {
+    "count": 367
+  },
   "title": "Kernel NDVI (daily)",
   "extent": {
     "spatial": {
@@ -315,7 +319,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 23689,
+      "file:size": 23663,
       "roles": [
         "collection-mirror"
       ]

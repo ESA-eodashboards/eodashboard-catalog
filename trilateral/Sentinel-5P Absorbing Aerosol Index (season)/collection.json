@@ -87,6 +87,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "eox:colorlegend": {
     "domain": [
       1.0,
@@ -374,6 +377,12 @@
   "satellite": [
     "Sentinel-5P"
   ],
+  "stats:items": {
+    "count": 7
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Sentinel-5P Absorbing Aerosol Index (season)",
   "extent": {
     "spatial": {

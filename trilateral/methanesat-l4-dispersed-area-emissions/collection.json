@@ -113,7 +113,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/authentication/v1.1.0/schema.json"
+    "https://stac-extensions.github.io/authentication/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/methanesat_l4/methanesat_l4_thumbnail.jpg",
   "themes": [
@@ -140,6 +141,12 @@
       "in": "query"
     }
   },
+  "stats:items": {
+    "count": 0
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Methanesat Dispersed Area Emissions",
   "extent": {
     "spatial": {
@@ -155,8 +162,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-12-18T09:44:22.775727Z",
-          "2026-12-18T09:44:22.775727Z"
+          "2026-12-22T10:32:51.696829Z",
+          "2026-12-22T10:32:51.696829Z"
         ]
       ]
     }

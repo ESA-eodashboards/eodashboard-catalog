@@ -108,7 +108,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "sci:publications": [
     {
@@ -174,6 +175,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/xcube_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/RECCAP2_8_edge_biomass_change/chart.json",
+  "stats:items": {
+    "count": 8
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Edge biomass change (CCI RECCAP2)",
   "extent": {
     "spatial": {

@@ -103,7 +103,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "eox:colorlegend": {
     "domain": [
@@ -170,6 +171,12 @@
   "satellite": [
     "GCOM-W"
   ],
+  "stats:items": {
+    "count": 94
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Sea Surface Temperature (GCOM-W)",
   "extent": {
     "spatial": {
@@ -220,8 +227,8 @@
       "ENSST"
     ],
     "themes": [
-      "water",
-      "extreme-events"
+      "extreme-events",
+      "water"
     ],
     "satellite": [
       "GCOM-W"

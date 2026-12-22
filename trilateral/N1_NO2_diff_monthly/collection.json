@@ -108,6 +108,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Mean NO2 column density compared to 2015-2019 baseline [10^15 mol/cm²]",
   "thumbnail": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_NO2_diff_monthly/N1_NO2_diff_monthly.jpg",
   "themes": [
@@ -131,6 +134,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/veda_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_NO2_diff_monthly/chart.json",
+  "stats:items": {
+    "count": 105
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Nitrogen Dioxide (Monthly Difference)",
   "extent": {
     "spatial": {

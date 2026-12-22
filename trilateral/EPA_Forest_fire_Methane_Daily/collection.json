@@ -91,7 +91,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Daily emissions from sector 5 from forest fires for 2012, gridded.",
   "eodash:stories": {
@@ -137,6 +138,12 @@
   "subcode": "EPA_Forest_fire_Methane_Daily",
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/veda_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/EPA_Forest_fire_Methane_Daily/chart.json",
+  "stats:items": {
+    "count": 366
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Forest Fires daily - EPA Methane Emissions 2012",
   "extent": {
     "spatial": {

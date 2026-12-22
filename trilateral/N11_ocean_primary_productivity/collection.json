@@ -101,6 +101,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "sci:publications": [
     {
       "citation": "Kameda, T., Ishizaka, J. Size-Fractionated Primary Production Estimated by a Two-Phytoplankton Community Model Applicable to Ocean Color Remote Sensing. J Oceanogr 61, 663–672 (2005).\n",
@@ -152,6 +155,12 @@
   "satellite": [
     "GCOM-C"
   ],
+  "stats:items": {
+    "count": 103
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Ocean Primary Productivity (GCOM-C)",
   "extent": {
     "spatial": {

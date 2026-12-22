@@ -110,6 +110,9 @@
       "title": "Earth Observing Dashboard"
     }
   ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
+  ],
   "subtitle": "Global 3-daily Carbon monoxide",
   "eox:colorlegend": {
     "domain": [
@@ -154,6 +157,12 @@
   ],
   "eodash:jsonform": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/defaults/sh_form.json",
   "eodash:vegadefinition": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/collections/N1_CO/chart.json",
+  "stats:items": {
+    "count": 2654
+  },
+  "stats:collections": {
+    "count": 1
+  },
   "title": "Carbon Monoxide observed by Sentinel-5p TROPOMI",
   "extent": {
     "spatial": {
@@ -191,8 +200,8 @@
       "N1_CO"
     ],
     "themes": [
-      "atmosphere",
-      "extreme-events"
+      "extreme-events",
+      "atmosphere"
     ],
     "satellite": [
       "Sentinel-5P"

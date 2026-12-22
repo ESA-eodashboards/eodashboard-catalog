@@ -34,7 +34,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Percentage of sea ice coverage [%]",
   "eox:colorlegend": {
@@ -93,6 +94,9 @@
     "def": "+proj=stere +lat_0=90 +lat_ts=70 +lon_0=-45 +x_0=0 +y_0=0 +a=6378273 +b=6356889.449 +units=m +no_defs +type=crs"
   },
   "endpointtype": "WMS_Time",
+  "stats:items": {
+    "count": 5110
+  },
   "title": "Sea ice concentration GCOM-W - Arctic",
   "extent": {
     "spatial": {
@@ -129,7 +133,7 @@
       "href": "./items.parquet",
       "type": "application/vnd.apache.parquet",
       "title": "GeoParquet Items",
-      "file:size": 120600,
+      "file:size": 120552,
       "roles": [
         "collection-mirror"
       ]

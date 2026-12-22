@@ -68,7 +68,8 @@
     }
   ],
   "stac_extensions": [
-    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json"
+    "https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/stats/v0.2.0/schema.json"
   ],
   "subtitle": "Early Rice Planting in Sacramento, California, USA",
   "eox:colorlegend": {
@@ -145,6 +146,12 @@
   ],
   "locations": true,
   "endpointtype": "GeoDB",
+  "stats:items": {
+    "count": 1299
+  },
+  "stats:collections": {
+    "count": 5
+  },
   "title": "Rice planting",
   "extent": {
     "spatial": {
