@@ -19,7 +19,8 @@
         "4.5e9"
       ],
       "Bidx": 1,
-      "Unit": "10^9 [molec/cm2/s]"
+      "Unit": "10^9 [molec/cm2/s]",
+      "DisplayUnitMultiplier": 1e-9
     }
   ],
   "Image": "EPA_Field_burning_Monthly/thumbnail.jpg",

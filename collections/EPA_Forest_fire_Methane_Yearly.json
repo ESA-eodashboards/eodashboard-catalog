@@ -19,7 +19,8 @@
         "2e10"
       ],
       "Bidx": 1,
-      "Unit": "10^10 [molec/cm2/s]"
+      "Unit": "10^10 [molec/cm2/s]",
+      "DisplayUnitMultiplier": 1e-10
     }
   ],
   "Image": "EPA_Forest_fire_Methane_Yearly/thumbnail.jpg",

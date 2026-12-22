@@ -60,10 +60,11 @@
   },
   "Resources": [
     {
-      "EndPoint": "https://services.sentinel-hub.com/ogc/wms/{SH_INSTANCE_ID}",
+      "EndPoint": "https://sh.dataspace.copernicus.eu",
+      "CustomSHEnvId": "CDSE",
       "Name": "WMS",
       "Type": "OverwriteTimes",
-      "LayerId": "SENTINEL-1-EW",
+      "LayerId": "IW_VV",
       "OverwriteBBox": [
         -103,
         -75,

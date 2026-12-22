@@ -45,9 +45,10 @@
       "InputData": [
         {
           "Identifier": "S2L2A",
-          "Url": "https://services.sentinel-hub.com/ogc/wms/",
+          "Url": "https://sh.dataspace.copernicus.eu",
           "Type": "WMS",
-          "Layers": "SENTINEL-2-L2A-TRUE-COLOR"
+          "Layers": "SENTINEL_2_L2A_TRUE_COLOR",
+          "CustomSHEnvId": "CDSE"
         }
       ]
     }

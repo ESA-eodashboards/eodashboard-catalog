@@ -49,7 +49,8 @@
         "3e15"
       ],
       "Bidx": 1,
-      "Unit": "NO2 difference [10^15 molecules/cm\u00b2]"
+      "Unit": "NO2 difference [10^15 molecules/cm\u00b2]",
+      "DisplayUnitMultiplier": 1e-15
     }
   ],
   "Provider": [
