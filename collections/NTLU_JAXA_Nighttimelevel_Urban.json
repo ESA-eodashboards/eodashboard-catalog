@@ -36,7 +36,10 @@
       "Assets": [
         "data"
       ],
-      "NoData": 0,
+      "Rescale": [
+        0,
+        200
+      ],
       "Resampling": "nearest"
     }
   ],
